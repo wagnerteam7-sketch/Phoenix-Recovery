@@ -7,25 +7,25 @@
 *Bring your lost files back to life.*
 
 ![Windows](https://img.shields.io/badge/Windows-x64-0078D6?logo=windows)
-![Version](https://img.shields.io/badge/Version-1.7.0_Beta_3-blue)
+![Version](https://img.shields.io/badge/Version-1.7.0_Beta_4-blue)
 ![License](https://img.shields.io/badge/License-Freeware-green)
 ![Downloads](https://img.shields.io/github/downloads/wagnerteam7-sketch/Phoenix-Recovery/total?color=blue&label=Downloads)
 
-**Phoenix Recovery 1.7.0 Beta 3 · Windows x64 · 18.9 MiB**
+**Phoenix Recovery 1.7.0 Beta 4 · Windows x64 · 18.9 MiB**
 
-[![Download Beta 3 for Windows x64](https://img.shields.io/badge/DOWNLOAD-BETA%203%20%7C%20WINDOWS%20x64-0066CC?style=for-the-badge)](https://github.com/wagnerteam7-sketch/Phoenix-Recovery/releases/download/v1.7.0-beta.3/Phoenix_Recovery_1.7.0_Beta3_Windows_x64.zip)
+[![Download Beta 4 for Windows x64](https://img.shields.io/badge/DOWNLOAD-BETA%204%20%7C%20WINDOWS%20x64-0066CC?style=for-the-badge)](https://github.com/wagnerteam7-sketch/Phoenix-Recovery/releases/download/v1.7.0-beta.4/Phoenix_Recovery_1.7.0_Beta4_Windows_x64.zip)
 
-[**Télécharger la Beta 3 / Download Beta 3**](https://github.com/wagnerteam7-sketch/Phoenix-Recovery/releases/download/v1.7.0-beta.3/Phoenix_Recovery_1.7.0_Beta3_Windows_x64.zip) · [SHA-256](https://github.com/wagnerteam7-sketch/Phoenix-Recovery/releases/download/v1.7.0-beta.3/Phoenix_Recovery_1.7.0_Beta3_Windows_x64.zip.sha256) · [Notes de version / Release notes](https://github.com/wagnerteam7-sketch/Phoenix-Recovery/releases/tag/v1.7.0-beta.3)
+[**Télécharger la Beta 4 / Download Beta 4**](https://github.com/wagnerteam7-sketch/Phoenix-Recovery/releases/download/v1.7.0-beta.4/Phoenix_Recovery_1.7.0_Beta4_Windows_x64.zip) · [SHA-256](https://github.com/wagnerteam7-sketch/Phoenix-Recovery/releases/download/v1.7.0-beta.4/Phoenix_Recovery_1.7.0_Beta4_Windows_x64.zip.sha256) · [Notes de version / Release notes](https://github.com/wagnerteam7-sketch/Phoenix-Recovery/releases/tag/v1.7.0-beta.4)
 
 </div>
 
 ---
 
-## Nouveautés de la Beta 3 / What's new in Beta 3
+## Nouveautés de la Beta 4 / What's new in Beta 4
 
-**FR** — Nouveau logo, prévisualisation des images et extraits de texte après extraction, recherche par nom, chemin ou format et filtre par état d’intégrité. Contrôles limités en arrière-plan sur les résultats filtrés. Les moteurs et protections de reprise de la Beta 2 sont conservés.
+**FR** — Deux modes dans une fenêtre compacte : récupération directe et Smart Recovery (analyse, sélection puis extraction). Prévisualisation limitée avant récupération, estimation de taille et reprise sélective. Le menu Aide permet de rechercher une nouvelle version, de vérifier son empreinte SHA-256 et de l’installer dans un dossier séparé.
 
-**EN** — New logo, preview of supported images and text excerpts after recovery, search by name, path or format, and integrity status filtering. Limited background checks of filtered results. Beta 2 recovery engines and checkpoint protection are preserved.
+**EN** — Two workflows in a compact window: direct recovery and Smart Recovery (scan, select, then extract). Limited pre-recovery preview, size estimates and selective session resumption. The Help menu checks for a newer release, verifies its SHA-256 checksum and installs it in a separate folder.
 
 ## Screenshot / Capture d’écran
 
@@ -43,6 +43,8 @@ designed to recover lost or accidentally deleted files.
 ### Features
 
 - Physical drive and disk image scanning
+- Direct recovery and Smart Recovery with pre-extraction selection
+- Built-in update checker with side-by-side installation
 - Automatic recovery engine selection
 - NTFS / MFT recovery engine
 - Deep signature scanning
@@ -63,6 +65,8 @@ de données sous Windows.
 ### Fonctionnalités
 
 - Analyse des disques physiques et images disque
+- Récupération directe et Smart Recovery avec sélection avant extraction
+- Recherche de mises à jour intégrée et installation dans un dossier séparé
 - Sélection automatique du moteur de récupération
 - Moteur NTFS / MFT
 - Analyse approfondie par signatures
@@ -79,9 +83,9 @@ de données sous Windows.
 
 ## Download / Téléchargement
 
-[Phoenix Recovery 1.7.0 Beta 3 — Windows x64](https://github.com/wagnerteam7-sketch/Phoenix-Recovery/releases/tag/v1.7.0-beta.3)
+[Phoenix Recovery 1.7.0 Beta 4 — Windows x64](https://github.com/wagnerteam7-sketch/Phoenix-Recovery/releases/tag/v1.7.0-beta.4)
 
-[Direct ZIP download / Téléchargement direct](https://github.com/wagnerteam7-sketch/Phoenix-Recovery/releases/download/v1.7.0-beta.3/Phoenix_Recovery_1.7.0_Beta3_Windows_x64.zip) · [SHA-256](https://github.com/wagnerteam7-sketch/Phoenix-Recovery/releases/download/v1.7.0-beta.3/Phoenix_Recovery_1.7.0_Beta3_Windows_x64.zip.sha256)
+[Direct ZIP download / Téléchargement direct](https://github.com/wagnerteam7-sketch/Phoenix-Recovery/releases/download/v1.7.0-beta.4/Phoenix_Recovery_1.7.0_Beta4_Windows_x64.zip) · [SHA-256](https://github.com/wagnerteam7-sketch/Phoenix-Recovery/releases/download/v1.7.0-beta.4/Phoenix_Recovery_1.7.0_Beta4_Windows_x64.zip.sha256)
 
 [Previous versions / Versions précédentes](https://github.com/wagnerteam7-sketch/Phoenix-Recovery/releases)
 
@@ -95,7 +99,7 @@ de données sous Windows.
 
 ## Installation
 
-1. Téléchargez le ZIP Windows x64 de la Beta 3. / Download the Beta 3 Windows x64 ZIP.
+1. Téléchargez le ZIP Windows x64 de la Beta 4. / Download the Beta 4 Windows x64 ZIP.
 2. Extrayez tous les fichiers sur un disque distinct de la source. / Extract all files to a different physical drive from the source.
 3. Lancez `PhoenixRecovery.exe`. / Run `PhoenixRecovery.exe`.
 
