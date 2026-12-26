@@ -20,6 +20,12 @@
 
 ---
 
+## Screenshot / Capture d’écran
+
+![Phoenix Recovery 1.7.0 — Windows interface](phoenix-screenshot.png)
+
+---
+
 ## English
 
 Phoenix Recovery is a free data recovery application
