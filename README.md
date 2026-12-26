@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="phoenix-logo.png" width="180" alt="Phoenix Recovery">
+<img src="phoenix-logo.png" width="280" alt="Phoenix Recovery">
 
 # PHOENIX RECOVERY
 
@@ -28,6 +28,8 @@
 **EN** — Beta 2 improves recovery session protection, checkpoint safety and resumption after an interruption. The interface and recovery engines remain unchanged.
 
 ## Screenshot / Capture d’écran
+
+*Previous beta / Version bêta précédente*
 
 ![Phoenix Recovery 1.7.0 — Windows interface](phoenix-screenshot.png)
 
