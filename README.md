@@ -7,25 +7,25 @@
 *Bring your lost files back to life.*
 
 ![Windows](https://img.shields.io/badge/Windows-x64-0078D6?logo=windows)
-![Version](https://img.shields.io/badge/Version-1.7.0_Beta_5-blue)
+![Version](https://img.shields.io/badge/Version-1.7.0_Beta_10-blue)
 ![License](https://img.shields.io/badge/License-Freeware-green)
-![Downloads](https://img.shields.io/github/downloads/wagnerteam7-sketch/Phoenix-Recovery/total?color=blue&label=Downloads)
+![Downloads](https://img.shields.io/github/downloads/wagnerteam7/Phoenix-Recovery/total?color=blue&label=Downloads)
 
-**Phoenix Recovery 1.7.0 Beta 5 · Windows x64 · 18.9 MiB**
+**Phoenix Recovery 1.7.0 Beta 10 · Windows x64 · 19.0 MiB**
 
-[![Download Beta 5 for Windows x64](https://img.shields.io/badge/DOWNLOAD-BETA%205%20%7C%20WINDOWS%20x64-0066CC?style=for-the-badge)](https://github.com/wagnerteam7-sketch/Phoenix-Recovery/releases/download/v1.7.0-beta.5/Phoenix_Recovery_1.7.0_Beta5_Windows_x64.zip)
+[![Download Beta 10 for Windows x64](https://img.shields.io/badge/DOWNLOAD-BETA%2010%20%7C%20WINDOWS%20x64-0066CC?style=for-the-badge)](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.7.0-beta.10/Phoenix_Recovery_1.7.0_Beta10_Windows_x64.zip)
 
-[**Télécharger la Beta 5 / Download Beta 5**](https://github.com/wagnerteam7-sketch/Phoenix-Recovery/releases/download/v1.7.0-beta.5/Phoenix_Recovery_1.7.0_Beta5_Windows_x64.zip) · [SHA-256](https://github.com/wagnerteam7-sketch/Phoenix-Recovery/releases/download/v1.7.0-beta.5/Phoenix_Recovery_1.7.0_Beta5_Windows_x64.zip.sha256) · [Notes de version / Release notes](https://github.com/wagnerteam7-sketch/Phoenix-Recovery/releases/tag/v1.7.0-beta.5)
+[**Télécharger la Beta 10 / Download Beta 10**](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.7.0-beta.10/Phoenix_Recovery_1.7.0_Beta10_Windows_x64.zip) · [SHA-256](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.7.0-beta.10/Phoenix_Recovery_1.7.0_Beta10_Windows_x64.zip.sha256) · [Notes de version / Release notes](https://github.com/wagnerteam7/Phoenix-Recovery/releases/tag/v1.7.0-beta.10)
 
 </div>
 
 ---
 
-## Nouveautés de la Beta 5 / What's new in Beta 5
+## Nouveautés de la Beta 10 / What's new in Beta 10
 
-**FR** — Mode sombre et mode clair dans le menu **Apparence**. Le changement est immédiat dans les deux parcours de récupération et le choix est mémorisé. Les moteurs, le logo et les dimensions de la fenêtre restent inchangés. Depuis la Beta 4, la recherche de mises à jour est accessible dans le menu Aide.
+**FR** — Une seule option **Limiter la taille par fichier (Go)** dans le menu Moteur s'applique désormais à tous les formats. Décochée par défaut, elle retire le plafond utilisateur. Si elle est activée, le seuil est réglable de 1 à 65 536 Go (champ proposé : 32 Go ; 1 Go = 1 024 Mo). Les sessions reprises conservent leurs seuils enregistrés, y compris les anciens seuils distincts de la Beta 9. Lancez une nouvelle analyse dans un dossier vide pour appliquer un nouveau réglage. Les tailles inconnues restent estimées.
 
-**EN** — Light and dark themes in the **Appearance** menu. Switch instantly in both recovery workflows; your preference is saved locally. Recovery engines, logo and window dimensions remain unchanged. Since Beta 4, the Help menu can check for updates.
+**EN** — A single **Limit file size (GB)** option in the Engine menu now applies to all formats. Disabled by default, it removes the user-defined cap. When enabled, the limit can be set from 1 to 65,536 GB (field defaults to 32 GB; 1 GB = 1,024 MB). Resumed sessions retain their saved limits, including separate Beta 9 limits. Start a new analysis in an empty destination folder to apply new settings. Unknown-length signatures remain estimates.
 
 ## Screenshot / Capture d’écran
 
@@ -49,6 +49,10 @@ designed to recover lost or accidentally deleted files.
 - Automatic recovery engine selection
 - NTFS / MFT recovery engine
 - Deep signature scanning
+- FAT32 / exFAT deleted directory entry scanning (manual selection; limited to accessible directory entries)
+- Optional unified per-file size limit
+- Disk health information and resumable raw disk imaging (experimental)
+- HTML / CSV result and SHA-256 duplicate group exports
 - File format filtering
 - Pause and resume recovery sessions
 - Alternative destination drive when output space runs low
@@ -72,6 +76,10 @@ de données sous Windows.
 - Sélection automatique du moteur de récupération
 - Moteur NTFS / MFT
 - Analyse approfondie par signatures
+- Recherche des entrées supprimées FAT32 / exFAT (sélection manuelle ; répertoires accessibles uniquement)
+- Limite de taille unifiée par fichier, facultative
+- Informations sur la santé du disque et création d’image brute avec reprise (expérimental)
+- Export HTML / CSV des résultats et groupes de doublons SHA-256
 - Filtrage des formats de fichiers
 - Pause et reprise des sessions
 - Changement de lecteur de destination en cas de manque d’espace
@@ -85,11 +93,11 @@ de données sous Windows.
 
 ## Download / Téléchargement
 
-[Phoenix Recovery 1.7.0 Beta 5 — Windows x64](https://github.com/wagnerteam7-sketch/Phoenix-Recovery/releases/tag/v1.7.0-beta.5)
+[Phoenix Recovery 1.7.0 Beta 10 — Windows x64](https://github.com/wagnerteam7/Phoenix-Recovery/releases/tag/v1.7.0-beta.10)
 
-[Direct ZIP download / Téléchargement direct](https://github.com/wagnerteam7-sketch/Phoenix-Recovery/releases/download/v1.7.0-beta.5/Phoenix_Recovery_1.7.0_Beta5_Windows_x64.zip) · [SHA-256](https://github.com/wagnerteam7-sketch/Phoenix-Recovery/releases/download/v1.7.0-beta.5/Phoenix_Recovery_1.7.0_Beta5_Windows_x64.zip.sha256)
+[Direct ZIP download / Téléchargement direct](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.7.0-beta.10/Phoenix_Recovery_1.7.0_Beta10_Windows_x64.zip) · [SHA-256](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.7.0-beta.10/Phoenix_Recovery_1.7.0_Beta10_Windows_x64.zip.sha256)
 
-[Previous versions / Versions précédentes](https://github.com/wagnerteam7-sketch/Phoenix-Recovery/releases)
+[Previous versions / Versions précédentes](https://github.com/wagnerteam7/Phoenix-Recovery/releases)
 
 ## Recovery engines / Moteurs de récupération
 
@@ -98,10 +106,11 @@ de données sous Windows.
 | Automatic / Automatique | Automatic engine selection / Sélection automatique du moteur |
 | NTFS / MFT | NTFS file system metadata analysis / Analyse des métadonnées NTFS |
 | Deep signatures / Signatures approfondies | File signature scanning / Recherche par signatures de fichiers |
+| FAT32 / exFAT | Deleted directory entry scanning (manual selection, experimental) / Recherche d’entrées supprimées (sélection manuelle, expérimental) |
 
 ## Installation
 
-1. Téléchargez le ZIP Windows x64 de la Beta 5. / Download the Beta 5 Windows x64 ZIP.
+1. Téléchargez le ZIP Windows x64 de la Beta 10. / Download the Beta 10 Windows x64 ZIP.
 2. Extrayez tous les fichiers sur un disque distinct de la source. / Extract all files to a different physical drive from the source.
 3. Lancez `PhoenixRecovery.exe`. / Run `PhoenixRecovery.exe`.
 
@@ -114,7 +123,7 @@ Récupérez toujours sur un autre disque physique. Les contrôles d’intégrit�
 
 ## Support
 
-[Report a bug / Signaler un problème](https://github.com/wagnerteam7-sketch/Phoenix-Recovery/issues)
+[Report a bug / Signaler un problème](https://github.com/wagnerteam7/Phoenix-Recovery/issues)
 
 ---
 
