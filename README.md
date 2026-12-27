@@ -7,25 +7,25 @@
 *Bring your lost files back to life.*
 
 ![Windows](https://img.shields.io/badge/Windows-x64-0078D6?logo=windows)
-![Version](https://img.shields.io/badge/Version-1.7.0_Beta_12-blue)
+![Version](https://img.shields.io/badge/Version-1.7.0_Beta_13-blue)
 ![License](https://img.shields.io/badge/License-Freeware-green)
 ![Downloads](https://img.shields.io/github/downloads/wagnerteam7/Phoenix-Recovery/total?color=blue&label=Downloads)
 
-**Phoenix Recovery 1.7.0 Beta 12 · Windows x64 · 19.2 MiB**
+**Phoenix Recovery 1.7.0 Beta 13 · Windows x64 · 19.2 MiB**
 
-[![Download Beta 12 for Windows x64](https://img.shields.io/badge/DOWNLOAD-BETA%2012%20%7C%20WINDOWS%20x64-0066CC?style=for-the-badge)](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.7.0-beta.12/Phoenix_Recovery_1.7.0_Beta12_Windows_x64.zip)
+[![Download Beta 13 for Windows x64](https://img.shields.io/badge/DOWNLOAD-BETA%2013%20%7C%20WINDOWS%20x64-0066CC?style=for-the-badge)](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.7.0-beta.13/Phoenix_Recovery_1.7.0_Beta13_Windows_x64.zip)
 
-[**Télécharger la Beta 12 / Download Beta 12**](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.7.0-beta.12/Phoenix_Recovery_1.7.0_Beta12_Windows_x64.zip) · [SHA-256](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.7.0-beta.12/Phoenix_Recovery_1.7.0_Beta12_Windows_x64.zip.sha256) · [Notes de version / Release notes](https://github.com/wagnerteam7/Phoenix-Recovery/releases/tag/v1.7.0-beta.12)
+[**Télécharger la Beta 13 / Download Beta 13**](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.7.0-beta.13/Phoenix_Recovery_1.7.0_Beta13_Windows_x64.zip) · [SHA-256](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.7.0-beta.13/Phoenix_Recovery_1.7.0_Beta13_Windows_x64.zip.sha256) · [Notes de version / Release notes](https://github.com/wagnerteam7/Phoenix-Recovery/releases/tag/v1.7.0-beta.13)
 
 </div>
 
 ---
 
-## Nouveautés de la Beta 12 / What's new in Beta 12
+## Nouveautés de la Beta 13 / What's new in Beta 13
 
-**FR** — Détections en direct, résultats accessibles pendant la récupération et prévisualisation des images et extraits de texte compatibles. Extraction progressive en mode direct sur FAT32/exFAT et signatures séquentielles, détection automatique FAT et EXT. Nouveau moteur expérimental EXT2/EXT3/EXT4 pour les systèmes de fichiers Linux depuis Windows. Améliorations de la progression, de la pause et de la reprise des sessions.
+**FR** — Détection par signatures renforcée : réduction des faux positifs, JPEG standard et progressif, WAV, WMV/ASF, FLV, RealMedia, MXF et FLAC. La mesure des trames MP3 (ID3v2), AAC et paquets MPEG-PS contigus limite les données parasites et la fragmentation artificielle. Récupération des petits fichiers à frontière mesurée ; tailles estimées signalées par ~. Détections en direct, accès aux résultats pendant le scan, estimation du temps restant, pause et reprise conservés. EXT2/EXT3/EXT4 reste expérimental.
 
-**EN** — Live detections, access to completed files during recovery and supported image/text previews. Progressive direct recovery for FAT32/exFAT and sequential signatures, automatic FAT and EXT detection. New experimental EXT2/EXT3/EXT4 engine for Linux file systems from Windows. Improvements to progress reporting, pausing and session resumption.
+**EN** — Improved signature validation reduces false positives and corrects JPEG, WAV, WMV/ASF, FLV, RealMedia, MXF and FLAC detection. Contiguous MP3 (ID3v2), AAC and MPEG-PS frame/packet measurement helps reduce trailing data and artificial splitting. Small files with measured boundaries can be recovered; estimated sizes are marked with ~. Live results, ETA, pause and session resumption retained. EXT2/EXT3/EXT4 remains experimental.
 
 ## Screenshot / Capture d’écran
 
@@ -97,9 +97,9 @@ de données sous Windows.
 
 ## Download / Téléchargement
 
-[Phoenix Recovery 1.7.0 Beta 12 — Windows x64](https://github.com/wagnerteam7/Phoenix-Recovery/releases/tag/v1.7.0-beta.12)
+[Phoenix Recovery 1.7.0 Beta 13 — Windows x64](https://github.com/wagnerteam7/Phoenix-Recovery/releases/tag/v1.7.0-beta.13)
 
-[Direct ZIP download / Téléchargement direct](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.7.0-beta.12/Phoenix_Recovery_1.7.0_Beta12_Windows_x64.zip) · [SHA-256](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.7.0-beta.12/Phoenix_Recovery_1.7.0_Beta12_Windows_x64.zip.sha256)
+[Direct ZIP download / Téléchargement direct](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.7.0-beta.13/Phoenix_Recovery_1.7.0_Beta13_Windows_x64.zip) · [SHA-256](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.7.0-beta.13/Phoenix_Recovery_1.7.0_Beta13_Windows_x64.zip.sha256)
 
 [Previous versions / Versions précédentes](https://github.com/wagnerteam7/Phoenix-Recovery/releases)
 
@@ -115,7 +115,7 @@ de données sous Windows.
 
 ## Installation
 
-1. Téléchargez le ZIP Windows x64 de la Beta 12. / Download the Beta 12 Windows x64 ZIP.
+1. Téléchargez le ZIP Windows x64 de la Beta 13. / Download the Beta 13 Windows x64 ZIP.
 2. Extrayez tous les fichiers sur un disque distinct de la source. / Extract all files to a different physical drive from the source.
 3. Lancez `PhoenixRecovery.exe`. / Run `PhoenixRecovery.exe`.
 
