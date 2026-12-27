@@ -1,0 +1,61 @@
+name: Refresh download badge
+
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: download-badge
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Count published Windows ZIP downloads
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import json, os, re, urllib.request
+          from pathlib import Path
+          total = 0
+          url = f"https://api.github.com/repos/{os.environ['GITHUB_REPOSITORY']}/releases?per_page=100"
+          while url:
+              req = urllib.request.Request(url, headers={"Authorization": "Bearer " + os.environ["GH_TOKEN"], "Accept": "application/vnd.github+json"})
+              with urllib.request.urlopen(req, timeout=30) as resp:
+                  releases = json.load(resp)
+                  links = resp.headers.get("Link", "")
+              if not isinstance(releases, list):
+                  raise ValueError("Invalid release data")
+              for release in releases:
+                  if not release.get("draft"):
+                      for asset in release.get("assets", []):
+                          if asset.get("name", "").endswith("_Windows_x64.zip"):
+                              total += int(asset["download_count"])
+              next_link = re.search(r'<(https://api\.github\.com/[^>]+)>; rel="next"', links)
+              url = next_link.group(1) if next_link else None
+          right = max(32, 12 + len(str(total)) * 8)
+          width = 66 + right
+          svg = f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="20" role="img" aria-label="Windows ZIP downloads: {total}"><title>Windows ZIP downloads: {total}</title><clipPath id="r"><rect width="{width}" height="20" rx="3"/></clipPath><g clip-path="url(#r)"><rect width="66" height="20" fill="#555"/><rect x="66" width="{right}" height="20" fill="#007ec6"/></g><g fill="#fff" font-family="Verdana,Arial,sans-serif" font-size="11" text-anchor="middle"><text x="33" y="14">Downloads</text><text x="{66+right/2:g}" y="14">{total}</text></g></svg>\n'
+          Path("downloads-badge.svg").write_text(svg, encoding="utf-8")
+          PY
+      - name: Commit only when the count changes
+        shell: bash
+        run: |
+          if git diff --quiet -- downloads-badge.svg; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- downloads-badge.svg
+          git commit -m "Update Windows ZIP download badge"
+          git push origin HEAD:main
