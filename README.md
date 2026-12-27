@@ -29,9 +29,9 @@
 
 ## Screenshot / Capture d’écran
 
-*Previous beta / Version bêta précédente*
+*Beta 10 — Dark mode / Mode sombre*
 
-![Phoenix Recovery 1.7.0 — Windows interface](phoenix-screenshot.png)
+![Phoenix Recovery 1.7.0 Beta 10 — Windows interface, dark mode](phoenix-screenshot.png)
 
 ---
 
