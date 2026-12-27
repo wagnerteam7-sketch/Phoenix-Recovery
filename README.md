@@ -6,14 +6,14 @@
 
 *Bring your lost files back to life.*
 
-![Windows](https://img.shields.io/badge/Windows-x64-0078D6?logo=windows)
-![Version](https://img.shields.io/badge/Version-1.8_R2-blue)
-![License](https://img.shields.io/badge/License-Freeware-green)
+![Windows](windows-badge.svg)
+![Version](version-badge.svg)
+![License](license-badge.svg)
 [![Downloads — Releases](downloads-badge.svg)](https://github.com/wagnerteam7/Phoenix-Recovery/releases)
 
 **Phoenix Recovery 1.8 R2 · Windows x64 · 19.2 MiB**
 
-[![Download 1.8 R2 for Windows x64](https://img.shields.io/badge/DOWNLOAD-1.8%20R2%20%7C%20WINDOWS%20x64-0066CC?style=for-the-badge)](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.2/Phoenix_Recovery_1.8.2_Windows_x64.zip)
+[![Download 1.8 R2 for Windows x64](download-r2-button.svg)](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.2/Phoenix_Recovery_1.8.2_Windows_x64.zip)
 
 [**Télécharger la 1.8 R2 / Download 1.8 R2**](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.2/Phoenix_Recovery_1.8.2_Windows_x64.zip) · [SHA-256](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.2/Phoenix_Recovery_1.8.2_Windows_x64.zip.sha256) · [Notes de version / Release notes](https://github.com/wagnerteam7/Phoenix-Recovery/releases/tag/v1.8.2)
 
