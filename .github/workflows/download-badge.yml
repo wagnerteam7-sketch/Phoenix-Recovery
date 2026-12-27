@@ -48,14 +48,14 @@ jobs:
           right = max(32, 12 + len(str(total)) * 8)
           width = 66 + right
           svg = f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="20" role="img" aria-label="Windows ZIP downloads: {total}"><title>Windows ZIP downloads: {total}</title><clipPath id="r"><rect width="{width}" height="20" rx="3"/></clipPath><g clip-path="url(#r)"><rect width="66" height="20" fill="#555"/><rect x="66" width="{right}" height="20" fill="#007ec6"/></g><g fill="#fff" font-family="Verdana,Arial,sans-serif" font-size="11" text-anchor="middle"><text x="33" y="14">Downloads</text><text x="{66+right/2:g}" y="14">{total}</text></g></svg>\n'
-          Path("downloads-badge.svg").write_text(svg, encoding="utf-8")
+          Path("downloads-count.svg").write_text(svg, encoding="utf-8")
           PY
       - name: Commit only when the count changes
         shell: bash
         run: |
-          if git diff --quiet -- downloads-badge.svg; then exit 0; fi
+          if git diff --quiet -- downloads-count.svg; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- downloads-badge.svg
+          git add -- downloads-count.svg
           git commit -m "Update Windows ZIP download badge"
           git push origin HEAD:main
