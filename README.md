@@ -9,7 +9,7 @@
 ![Windows](https://img.shields.io/badge/Windows-x64-0078D6?logo=windows)
 ![Version](https://img.shields.io/badge/Version-1.8_R2-blue)
 ![License](https://img.shields.io/badge/License-Freeware-green)
-![Downloads](https://img.shields.io/github/downloads/wagnerteam7/Phoenix-Recovery/total?color=blue&label=Downloads)
+[![Downloads — Releases](downloads-badge.svg)](https://github.com/wagnerteam7/Phoenix-Recovery/releases)
 
 **Phoenix Recovery 1.8 R2 · Windows x64 · 19.2 MiB**
 
