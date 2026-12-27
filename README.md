@@ -7,25 +7,27 @@
 *Bring your lost files back to life.*
 
 ![Windows](https://img.shields.io/badge/Windows-x64-0078D6?logo=windows)
-![Version](https://img.shields.io/badge/Version-1.7.0_Beta_13-blue)
+![Version](https://img.shields.io/badge/Version-1.8_R1-blue)
 ![License](https://img.shields.io/badge/License-Freeware-green)
 ![Downloads](https://img.shields.io/github/downloads/wagnerteam7/Phoenix-Recovery/total?color=blue&label=Downloads)
 
-**Phoenix Recovery 1.7.0 Beta 13 · Windows x64 · 19.2 MiB**
+**Phoenix Recovery 1.8 R1 · Windows x64 · 19.2 MiB**
 
-[![Download Beta 13 for Windows x64](https://img.shields.io/badge/DOWNLOAD-BETA%2013%20%7C%20WINDOWS%20x64-0066CC?style=for-the-badge)](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.7.0-beta.13/Phoenix_Recovery_1.7.0_Beta13_Windows_x64.zip)
+[![Download 1.8 R1 for Windows x64](https://img.shields.io/badge/DOWNLOAD-1.8%20R1%20%7C%20WINDOWS%20x64-0066CC?style=for-the-badge)](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.1/Phoenix_Recovery_1.8.1_Windows_x64.zip)
 
-[**Télécharger la Beta 13 / Download Beta 13**](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.7.0-beta.13/Phoenix_Recovery_1.7.0_Beta13_Windows_x64.zip) · [SHA-256](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.7.0-beta.13/Phoenix_Recovery_1.7.0_Beta13_Windows_x64.zip.sha256) · [Notes de version / Release notes](https://github.com/wagnerteam7/Phoenix-Recovery/releases/tag/v1.7.0-beta.13)
+[**Télécharger la 1.8 R1 / Download 1.8 R1**](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.1/Phoenix_Recovery_1.8.1_Windows_x64.zip) · [SHA-256](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.1/Phoenix_Recovery_1.8.1_Windows_x64.zip.sha256) · [Notes de version / Release notes](https://github.com/wagnerteam7/Phoenix-Recovery/releases/tag/v1.8.1)
+
+[**Site officiel / Official website**](https://wagnerteam7.github.io/Phoenix-Recovery/)
 
 </div>
 
 ---
 
-## Nouveautés de la Beta 13 / What's new in Beta 13
+## Nouveautés de la 1.8 R1 / What's new in 1.8 R1
 
-**FR** — Détection par signatures renforcée : réduction des faux positifs, JPEG standard et progressif, WAV, WMV/ASF, FLV, RealMedia, MXF et FLAC. La mesure des trames MP3 (ID3v2), AAC et paquets MPEG-PS contigus limite les données parasites et la fragmentation artificielle. Récupération des petits fichiers à frontière mesurée ; tailles estimées signalées par ~. Détections en direct, accès aux résultats pendant le scan, estimation du temps restant, pause et reprise conservés. EXT2/EXT3/EXT4 reste expérimental.
+**FR** — Nouvelle numérotation publique 1.8 R1 (version interne 1.8.1). Meilleure tolérance aux répertoires FAT32/exFAT endommagés et aux volumes non reconnus ; amélioration de la gestion des erreurs et de la fermeture. Conservation du journal lors d’un changement de langue et correction des rapports. Les moteurs de récupération et Smart Recovery, les améliorations de détection par signatures, la pause et la reprise de session restent disponibles. La récupération EXT2/EXT3/EXT4 reste expérimentale.
 
-**EN** — Improved signature validation reduces false positives and corrects JPEG, WAV, WMV/ASF, FLV, RealMedia, MXF and FLAC detection. Contiguous MP3 (ID3v2), AAC and MPEG-PS frame/packet measurement helps reduce trailing data and artificial splitting. Small files with measured boundaries can be recovered; estimated sizes are marked with ~. Live results, ETA, pause and session resumption retained. EXT2/EXT3/EXT4 remains experimental.
+**EN** — New public version numbering: 1.8 R1 (internal version 1.8.1). Improved handling of damaged FAT32/exFAT directories and unrecognized volumes, error handling and application shutdown. Recovery logs are retained when switching languages, and reports have been corrected. Existing recovery engines, Smart Recovery, signature detection improvements, pause and session resumption are preserved. EXT2/EXT3/EXT4 recovery remains experimental.
 
 ## Screenshot / Capture d’écran
 
@@ -97,9 +99,9 @@ de données sous Windows.
 
 ## Download / Téléchargement
 
-[Phoenix Recovery 1.7.0 Beta 13 — Windows x64](https://github.com/wagnerteam7/Phoenix-Recovery/releases/tag/v1.7.0-beta.13)
+[Phoenix Recovery 1.8 R1 — Windows x64](https://github.com/wagnerteam7/Phoenix-Recovery/releases/tag/v1.8.1)
 
-[Direct ZIP download / Téléchargement direct](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.7.0-beta.13/Phoenix_Recovery_1.7.0_Beta13_Windows_x64.zip) · [SHA-256](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.7.0-beta.13/Phoenix_Recovery_1.7.0_Beta13_Windows_x64.zip.sha256)
+[Direct ZIP download / Téléchargement direct](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.1/Phoenix_Recovery_1.8.1_Windows_x64.zip) · [SHA-256](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.1/Phoenix_Recovery_1.8.1_Windows_x64.zip.sha256)
 
 [Previous versions / Versions précédentes](https://github.com/wagnerteam7/Phoenix-Recovery/releases)
 
@@ -115,14 +117,14 @@ de données sous Windows.
 
 ## Installation
 
-1. Téléchargez le ZIP Windows x64 de la Beta 13. / Download the Beta 13 Windows x64 ZIP.
+1. Téléchargez le ZIP Windows x64 de la 1.8 R1. / Download the 1.8 R1 Windows x64 ZIP.
 2. Extrayez tous les fichiers sur un disque distinct de la source. / Extract all files to a different physical drive from the source.
 3. Lancez `PhoenixRecovery.exe`. / Run `PhoenixRecovery.exe`.
 
 ## Important
 
 Always recover files to a different physical drive.
-This beta version does not guarantee successful recovery. Integrity checks are limited; video playback and document rendering are not included.
+Recovery results are not guaranteed. Integrity checks are limited; video playback and document rendering are not included.
 
 Récupérez toujours sur un autre disque physique. Les contrôles d’intégrité sont limités et ne garantissent pas la récupération complète ; la lecture vidéo et le rendu des documents ne sont pas inclus.
 
