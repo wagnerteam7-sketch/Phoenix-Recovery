@@ -23,6 +23,24 @@
 
 ---
 
+## Prochaine version : 1.8 R2 / Upcoming release: 1.8 R2
+
+**Recovery Engine Upgrade — v1.8.2**
+
+La R2 a été compilée et testée sous Windows par le développeur. La publication des fichiers de diffusion est en attente ; la 1.8 R1 reste la dernière version publique.
+
+R2 has been built and tested on Windows by the developer. Public release files are pending; 1.8 R1 remains the latest public release.
+
+| Français | English |
+| --- | --- |
+| PNG : contrôle des blocs et CRC, fin IEND | PNG: chunk and CRC checks, IEND boundary |
+| ZIP/ZIP64 : validation du répertoire central | ZIP/ZIP64: central directory validation |
+| PDF : meilleure récupération des révisions incrémentales | PDF: improved incremental revision recovery |
+| GPT : utilisation de la table secondaire valide | GPT: validated backup partition table fallback |
+| FAT32/exFAT : avertissements et signalement des analyses partielles | FAT32/exFAT: warnings and partial scan reporting |
+
+Les modes Direct et Smart Recovery restent disponibles. / Direct and Smart Recovery modes are preserved.
+
 ## Nouveautés de la 1.8 R1 / What's new in 1.8 R1
 
 **FR** — Nouvelle numérotation publique 1.8 R1 (version interne 1.8.1). Meilleure tolérance aux répertoires FAT32/exFAT endommagés et aux volumes non reconnus ; amélioration de la gestion des erreurs et de la fermeture. Conservation du journal lors d’un changement de langue et correction des rapports. Les moteurs de récupération et Smart Recovery, les améliorations de détection par signatures, la pause et la reprise de session restent disponibles. La récupération EXT2/EXT3/EXT4 reste expérimentale.
