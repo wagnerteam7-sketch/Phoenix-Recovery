@@ -9,7 +9,7 @@
 ![Windows](windows-badge.svg)
 ![Version](version-badge.svg)
 ![License](license-badge.svg)
-[![Downloads — Releases](downloads-badge.svg)](https://github.com/wagnerteam7/Phoenix-Recovery/releases)
+[![Downloads — Windows ZIP count](downloads-count.svg)](https://github.com/wagnerteam7/Phoenix-Recovery/releases)
 
 **Phoenix Recovery 1.8 R2 · Windows x64 · 19.2 MiB**
 
