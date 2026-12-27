@@ -7,29 +7,29 @@
 *Bring your lost files back to life.*
 
 ![Windows](https://img.shields.io/badge/Windows-x64-0078D6?logo=windows)
-![Version](https://img.shields.io/badge/Version-1.7.0_Beta_10-blue)
+![Version](https://img.shields.io/badge/Version-1.7.0_Beta_12-blue)
 ![License](https://img.shields.io/badge/License-Freeware-green)
 ![Downloads](https://img.shields.io/github/downloads/wagnerteam7/Phoenix-Recovery/total?color=blue&label=Downloads)
 
-**Phoenix Recovery 1.7.0 Beta 10 · Windows x64 · 19.0 MiB**
+**Phoenix Recovery 1.7.0 Beta 12 · Windows x64 · 19.2 MiB**
 
-[![Download Beta 10 for Windows x64](https://img.shields.io/badge/DOWNLOAD-BETA%2010%20%7C%20WINDOWS%20x64-0066CC?style=for-the-badge)](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.7.0-beta.10/Phoenix_Recovery_1.7.0_Beta10_Windows_x64.zip)
+[![Download Beta 12 for Windows x64](https://img.shields.io/badge/DOWNLOAD-BETA%2012%20%7C%20WINDOWS%20x64-0066CC?style=for-the-badge)](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.7.0-beta.12/Phoenix_Recovery_1.7.0_Beta12_Windows_x64.zip)
 
-[**Télécharger la Beta 10 / Download Beta 10**](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.7.0-beta.10/Phoenix_Recovery_1.7.0_Beta10_Windows_x64.zip) · [SHA-256](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.7.0-beta.10/Phoenix_Recovery_1.7.0_Beta10_Windows_x64.zip.sha256) · [Notes de version / Release notes](https://github.com/wagnerteam7/Phoenix-Recovery/releases/tag/v1.7.0-beta.10)
+[**Télécharger la Beta 12 / Download Beta 12**](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.7.0-beta.12/Phoenix_Recovery_1.7.0_Beta12_Windows_x64.zip) · [SHA-256](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.7.0-beta.12/Phoenix_Recovery_1.7.0_Beta12_Windows_x64.zip.sha256) · [Notes de version / Release notes](https://github.com/wagnerteam7/Phoenix-Recovery/releases/tag/v1.7.0-beta.12)
 
 </div>
 
 ---
 
-## Nouveautés de la Beta 10 / What's new in Beta 10
+## Nouveautés de la Beta 12 / What's new in Beta 12
 
-**FR** — Une seule option **Limiter la taille par fichier (Go)** dans le menu Moteur s'applique désormais à tous les formats. Décochée par défaut, elle retire le plafond utilisateur. Si elle est activée, le seuil est réglable de 1 à 65 536 Go (champ proposé : 32 Go ; 1 Go = 1 024 Mo). Les sessions reprises conservent leurs seuils enregistrés, y compris les anciens seuils distincts de la Beta 9. Lancez une nouvelle analyse dans un dossier vide pour appliquer un nouveau réglage. Les tailles inconnues restent estimées.
+**FR** — Détections en direct, résultats accessibles pendant la récupération et prévisualisation des images et extraits de texte compatibles. Extraction progressive en mode direct sur FAT32/exFAT et signatures séquentielles, détection automatique FAT et EXT. Nouveau moteur expérimental EXT2/EXT3/EXT4 pour les systèmes de fichiers Linux depuis Windows. Améliorations de la progression, de la pause et de la reprise des sessions.
 
-**EN** — A single **Limit file size (GB)** option in the Engine menu now applies to all formats. Disabled by default, it removes the user-defined cap. When enabled, the limit can be set from 1 to 65,536 GB (field defaults to 32 GB; 1 GB = 1,024 MB). Resumed sessions retain their saved limits, including separate Beta 9 limits. Start a new analysis in an empty destination folder to apply new settings. Unknown-length signatures remain estimates.
+**EN** — Live detections, access to completed files during recovery and supported image/text previews. Progressive direct recovery for FAT32/exFAT and sequential signatures, automatic FAT and EXT detection. New experimental EXT2/EXT3/EXT4 engine for Linux file systems from Windows. Improvements to progress reporting, pausing and session resumption.
 
 ## Screenshot / Capture d’écran
 
-*Beta 10 — Dark mode / Mode sombre*
+*Beta 10 — Dark mode / Mode sombre (previous interface preview / aperçu d’une version précédente)*
 
 ![Phoenix Recovery 1.7.0 Beta 10 — Windows interface, dark mode](phoenix-screenshot.png)
 
@@ -49,7 +49,9 @@ designed to recover lost or accidentally deleted files.
 - Automatic recovery engine selection
 - NTFS / MFT recovery engine
 - Deep signature scanning
-- FAT32 / exFAT deleted directory entry scanning (manual selection; limited to accessible directory entries)
+- FAT32 / exFAT deleted directory entry scanning (limited to accessible directory entries)
+- Experimental EXT2 / EXT3 / EXT4 deleted inode recovery (synthetic filenames; no journal replay)
+- Live detections and access to completed files during recovery
 - Optional unified per-file size limit
 - Disk health information and resumable raw disk imaging (experimental)
 - HTML / CSV result and SHA-256 duplicate group exports
@@ -57,7 +59,7 @@ designed to recover lost or accidentally deleted files.
 - Pause and resume recovery sessions
 - Alternative destination drive when output space runs low
 - Automatic hardware performance profiles
-- Post-recovery image and text preview
+- Supported image and text preview during and after recovery
 - Result search and limited integrity checks
 - Multilingual interface (EN, FR, ES, RU, ZH)
 - Recovery logs
@@ -76,7 +78,9 @@ de données sous Windows.
 - Sélection automatique du moteur de récupération
 - Moteur NTFS / MFT
 - Analyse approfondie par signatures
-- Recherche des entrées supprimées FAT32 / exFAT (sélection manuelle ; répertoires accessibles uniquement)
+- Recherche des entrées supprimées FAT32 / exFAT (répertoires accessibles uniquement)
+- Récupération expérimentale EXT2 / EXT3 / EXT4 (inodes supprimés, noms synthétiques, sans rejouer le journal)
+- Détections en direct et accès aux fichiers terminés pendant la récupération
 - Limite de taille unifiée par fichier, facultative
 - Informations sur la santé du disque et création d’image brute avec reprise (expérimental)
 - Export HTML / CSV des résultats et groupes de doublons SHA-256
@@ -84,7 +88,7 @@ de données sous Windows.
 - Pause et reprise des sessions
 - Changement de lecteur de destination en cas de manque d’espace
 - Profils de performances matériels automatiques
-- Prévisualisation des images et textes après récupération
+- Prévisualisation des images et textes compatibles pendant et après récupération
 - Recherche dans les résultats et contrôles d’intégrité limités
 - Interface multilingue (FR, EN, ES, RU, ZH)
 - Journal de récupération
@@ -93,9 +97,9 @@ de données sous Windows.
 
 ## Download / Téléchargement
 
-[Phoenix Recovery 1.7.0 Beta 10 — Windows x64](https://github.com/wagnerteam7/Phoenix-Recovery/releases/tag/v1.7.0-beta.10)
+[Phoenix Recovery 1.7.0 Beta 12 — Windows x64](https://github.com/wagnerteam7/Phoenix-Recovery/releases/tag/v1.7.0-beta.12)
 
-[Direct ZIP download / Téléchargement direct](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.7.0-beta.10/Phoenix_Recovery_1.7.0_Beta10_Windows_x64.zip) · [SHA-256](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.7.0-beta.10/Phoenix_Recovery_1.7.0_Beta10_Windows_x64.zip.sha256)
+[Direct ZIP download / Téléchargement direct](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.7.0-beta.12/Phoenix_Recovery_1.7.0_Beta12_Windows_x64.zip) · [SHA-256](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.7.0-beta.12/Phoenix_Recovery_1.7.0_Beta12_Windows_x64.zip.sha256)
 
 [Previous versions / Versions précédentes](https://github.com/wagnerteam7/Phoenix-Recovery/releases)
 
@@ -106,11 +110,12 @@ de données sous Windows.
 | Automatic / Automatique | Automatic engine selection / Sélection automatique du moteur |
 | NTFS / MFT | NTFS file system metadata analysis / Analyse des métadonnées NTFS |
 | Deep signatures / Signatures approfondies | File signature scanning / Recherche par signatures de fichiers |
-| FAT32 / exFAT | Deleted directory entry scanning (manual selection, experimental) / Recherche d’entrées supprimées (sélection manuelle, expérimental) |
+| FAT32 / exFAT | Deleted directory entry scanning (experimental) / Recherche d’entrées supprimées (expérimental) |
+| EXT2 / EXT3 / EXT4 | Experimental deleted inode recovery, synthetic filenames / Récupération expérimentale des inodes supprimés, noms synthétiques |
 
 ## Installation
 
-1. Téléchargez le ZIP Windows x64 de la Beta 10. / Download the Beta 10 Windows x64 ZIP.
+1. Téléchargez le ZIP Windows x64 de la Beta 12. / Download the Beta 12 Windows x64 ZIP.
 2. Extrayez tous les fichiers sur un disque distinct de la source. / Extract all files to a different physical drive from the source.
 3. Lancez `PhoenixRecovery.exe`. / Run `PhoenixRecovery.exe`.
 
