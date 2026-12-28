@@ -23,6 +23,17 @@
 
 ---
 
+## Prochaine version : 1.8 R7 / Next release: 1.8 R7
+
+**Phoenix Recovery 1.8.7 — Lost Partition Recovery** est préparé pour Windows x64. Sa publication est en attente ; **la version 1.8 R6 reste la dernière version publique**.
+
+- Recherche MBR/GPT (table secondaire incluse) et analyse approfondie des volumes candidats NTFS, FAT32, exFAT et EXT.
+- Carte des partitions, signalement des chevauchements et ouverture virtuelle en lecture seule dans Smart Recovery.
+- Prévisualisation et reprise de session limitées à la partition sélectionnée.
+- Fonction expérimentale : aucun changement de table de partition et aucune garantie de récupération.
+
+**English:** 1.8 R7 is prepared for Windows x64 and awaiting public release. It adds experimental lost partition discovery, a partition map, overlap warnings and bounded read-only virtual volumes for Smart Recovery and session resumption. **1.8 R6 remains the current public download.**
+
 ## Nouveautés de la 1.8 R6 / What’s new in 1.8 R6
 
 **Phoenix Verify** regroupe les résultats par état dans un bilan graphique. Sélectionnez un état pour afficher les fichiers concernés. Phoenix contrôle notamment la structure des vidéos, des JPEG et des PDF, ainsi que les CRC des archives compatibles.
