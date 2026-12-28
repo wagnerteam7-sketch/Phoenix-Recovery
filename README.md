@@ -7,15 +7,15 @@
 *Bring your lost files back to life.*
 
 ![Windows](windows-badge.svg)
-![Version](version-badge.svg)
+![Version](version-badge.svg?v=186)
 ![License](license-badge.svg)
 [![Downloads — Windows ZIP count](downloads-count.svg)](https://github.com/wagnerteam7/Phoenix-Recovery/releases)
 
-**Phoenix Recovery 1.8 R3 · Windows x64 · 19.2 MiB**
+**Phoenix Recovery 1.8 R6 · Windows x64 · 19.94 MiB**
 
-[![Download 1.8 R3 for Windows x64](download-r3-button.svg)](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.3/Phoenix_Recovery_1.8.3_Windows_x64.zip)
+[![Download 1.8 R6 for Windows x64](download-r6-button.svg)](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.6/Phoenix_Recovery_1.8.6_Windows_x64.zip)
 
-[**Télécharger la 1.8 R3 / Download 1.8 R3**](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.3/Phoenix_Recovery_1.8.3_Windows_x64.zip) · [SHA-256](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.3/Phoenix_Recovery_1.8.3_Windows_x64.zip.sha256) · [Notes de version / Release notes](https://github.com/wagnerteam7/Phoenix-Recovery/releases/tag/v1.8.3)
+[**Télécharger la 1.8 R6 / Download 1.8 R6**](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.6/Phoenix_Recovery_1.8.6_Windows_x64.zip) · [SHA-256](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.6/Phoenix_Recovery_1.8.6_Windows_x64.zip.sha256) · [Notes de version / Release notes](https://github.com/wagnerteam7/Phoenix-Recovery/releases/tag/v1.8.6)
 
 [**Site officiel / Official website**](https://wagnerteam7.github.io/Phoenix-Recovery/)
 
@@ -23,13 +23,11 @@
 
 ---
 
-## Nouveautés de la 1.8 R3 / What's new in 1.8 R3
+## Nouveautés de la 1.8 R6 / What’s new in 1.8 R6
 
-**v1.8.3 · Mises à jour / Update checks**
+**Phoenix Verify** regroupe les résultats par état dans un bilan graphique. Sélectionnez un état pour afficher les fichiers concernés. Phoenix contrôle notamment la structure des vidéos, des JPEG et des PDF, ainsi que les CRC des archives compatibles.
 
-Par défaut, Phoenix propose uniquement des versions stables si vous utilisez une version stable. Les utilisateurs d’une bêta peuvent aussi recevoir les nouvelles bêtas. Le moteur de récupération reste celui de la 1.8 R2.
-
-Stable installations now receive stable updates by default. Beta installations can also receive newer betas. The recovery engine is unchanged from 1.8 R2.
+**Phoenix Verify** groups recovered files by status in a visual summary. Select a status to see matching files. Checks include video container structure, JPEG and PDF structure, and CRCs in supported archives.
 
 **Aide → Rechercher les mises à jour** · **Help → Check for updates**
 
@@ -66,7 +64,8 @@ designed to recover lost or accidentally deleted files.
 - Alternative destination drive when output space runs low
 - Automatic hardware performance profiles
 - Supported image and text preview during and after recovery
-- Result search and limited integrity checks
+- Optional audio and video previews with external FFmpeg
+- Integrity checks, status filters and a visual summary
 - Multilingual interface (EN, FR, ES, RU, ZH)
 - Recovery logs
 
@@ -95,7 +94,8 @@ de données sous Windows.
 - Changement de lecteur de destination en cas de manque d’espace
 - Profils de performances matériels automatiques
 - Prévisualisation des images et textes compatibles pendant et après récupération
-- Recherche dans les résultats et contrôles d’intégrité limités
+- Aperçus audio et vidéo avec FFmpeg installé séparément
+- Contrôles d’intégrité, filtres par état et bilan graphique
 - Interface multilingue (FR, EN, ES, RU, ZH)
 - Journal de récupération
 
@@ -103,9 +103,11 @@ de données sous Windows.
 
 ## Download / Téléchargement
 
-[Phoenix Recovery 1.8 R3 — Windows x64](https://github.com/wagnerteam7/Phoenix-Recovery/releases/tag/v1.8.3)
+[Phoenix Recovery 1.8 R6 — Windows x64](https://github.com/wagnerteam7/Phoenix-Recovery/releases/tag/v1.8.6)
 
-[Direct ZIP download / Téléchargement direct](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.3/Phoenix_Recovery_1.8.3_Windows_x64.zip) · [SHA-256](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.3/Phoenix_Recovery_1.8.3_Windows_x64.zip.sha256)
+[Direct ZIP download / Téléchargement direct](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.6/Phoenix_Recovery_1.8.6_Windows_x64.zip) · [SHA-256](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.6/Phoenix_Recovery_1.8.6_Windows_x64.zip.sha256)
+
+SHA-256 · `85ab6052bee01e1d3137b84441094d4acae9aa952f59abf5e0e0b77cbccd4c37`
 
 [Previous versions / Versions précédentes](https://github.com/wagnerteam7/Phoenix-Recovery/releases)
 
@@ -121,16 +123,26 @@ de données sous Windows.
 
 ## Installation
 
-1. Téléchargez le ZIP Windows x64 de la 1.8 R3. / Download the 1.8 R3 Windows x64 ZIP.
+1. Téléchargez le ZIP Windows x64 de la 1.8 R6. / Download the 1.8 R6 Windows x64 ZIP.
 2. Extrayez tous les fichiers sur un disque distinct de la source. / Extract all files to a different physical drive from the source.
 3. Lancez `PhoenixRecovery.exe`. / Run `PhoenixRecovery.exe`.
 
+### Aperçus multimédias / Media previews
+
+FFmpeg est facultatif. Pour lire jusqu’à 15 secondes d’audio ou de vidéo, installez FFmpeg pour Windows x64 séparément. Avant extraction, le fichier doit faire 8 Mio ou moins. La récupération et Phoenix Verify fonctionnent sans FFmpeg.
+
+FFmpeg is optional. Install FFmpeg for Windows x64 separately to preview up to 15 seconds of audio or video. Before extraction, the file must be 8 MiB or smaller. Recovery and Phoenix Verify work without FFmpeg.
+
+**Emplacements reconnus / Supported locations** (Windows)
+
+- `C:\Program Files\FFmpeg\bin\ffmpeg.exe`
+- `C:\Program Files\FFmpeg\ffmpeg.exe`
+
 ## Important
 
-Always recover files to a different physical drive.
-Recovery results are not guaranteed. Integrity checks are limited; video playback and document rendering are not included.
+Récupérez toujours les fichiers sur un autre disque physique. Un extrait lisible ou un contrôle réussi ne garantit pas que le fichier est intact.
 
-Récupérez toujours sur un autre disque physique. Les contrôles d’intégrité sont limités et ne garantissent pas la récupération complète ; la lecture vidéo et le rendu des documents ne sont pas inclus.
+Always recover files to another physical drive. A playable preview or a successful check does not guarantee that the entire file is intact.
 
 ## Support
 
