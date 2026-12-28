@@ -35,9 +35,9 @@ Stable installations now receive stable updates by default. Beta installations c
 
 ## Screenshot / Capture d’écran
 
-*1.8 R1 — Dark mode / Mode sombre (interface de référence / reference interface)*
+*1.8 R3 — Dark mode / Mode sombre*
 
-![Phoenix Recovery 1.8 R1 — Windows interface, dark mode](phoenix-screenshot.png)
+![Phoenix Recovery 1.8 R3 — Windows interface, dark mode](phoenix-screenshot.png?v=183)
 
 ---
 
