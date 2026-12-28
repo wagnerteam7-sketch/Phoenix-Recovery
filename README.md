@@ -11,11 +11,11 @@
 ![License](license-badge.svg)
 [![Downloads — Windows ZIP count](downloads-count.svg)](https://github.com/wagnerteam7/Phoenix-Recovery/releases)
 
-**Phoenix Recovery 1.8 R2 · Windows x64 · 19.2 MiB**
+**Phoenix Recovery 1.8 R3 · Windows x64 · 19.2 MiB**
 
-[![Download 1.8 R2 for Windows x64](download-r2-button.svg)](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.2/Phoenix_Recovery_1.8.2_Windows_x64.zip)
+[![Download 1.8 R3 for Windows x64](download-r3-button.svg)](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.3/Phoenix_Recovery_1.8.3_Windows_x64.zip)
 
-[**Télécharger la 1.8 R2 / Download 1.8 R2**](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.2/Phoenix_Recovery_1.8.2_Windows_x64.zip) · [SHA-256](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.2/Phoenix_Recovery_1.8.2_Windows_x64.zip.sha256) · [Notes de version / Release notes](https://github.com/wagnerteam7/Phoenix-Recovery/releases/tag/v1.8.2)
+[**Télécharger la 1.8 R3 / Download 1.8 R3**](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.3/Phoenix_Recovery_1.8.3_Windows_x64.zip) · [SHA-256](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.3/Phoenix_Recovery_1.8.3_Windows_x64.zip.sha256) · [Notes de version / Release notes](https://github.com/wagnerteam7/Phoenix-Recovery/releases/tag/v1.8.3)
 
 [**Site officiel / Official website**](https://wagnerteam7.github.io/Phoenix-Recovery/)
 
@@ -23,21 +23,15 @@
 
 ---
 
-## Nouveautés de la 1.8 R2 / What's new in 1.8 R2
+## Nouveautés de la 1.8 R3 / What's new in 1.8 R3
 
-**Recovery Engine Upgrade — v1.8.2**
+**v1.8.3 · Mises à jour / Update checks**
 
-**Disponible maintenant / Available now** — Windows x64, Freeware.
+Par défaut, Phoenix propose uniquement des versions stables si vous utilisez une version stable. Les utilisateurs d’une bêta peuvent aussi recevoir les nouvelles bêtas. Le moteur de récupération reste celui de la 1.8 R2.
 
-| Français | English |
-| --- | --- |
-| PNG : contrôle des blocs et CRC, fin IEND | PNG: chunk and CRC checks, IEND boundary |
-| ZIP/ZIP64 : validation du répertoire central | ZIP/ZIP64: central directory validation |
-| PDF : meilleure récupération des révisions incrémentales | PDF: improved incremental revision recovery |
-| GPT : utilisation de la table secondaire valide | GPT: validated backup partition table fallback |
-| FAT32/exFAT : avertissements et signalement des analyses partielles | FAT32/exFAT: warnings and partial scan reporting |
+Stable installations now receive stable updates by default. Beta installations can also receive newer betas. The recovery engine is unchanged from 1.8 R2.
 
-Les modes Direct et Smart Recovery restent disponibles. / Direct and Smart Recovery modes are preserved.
+**Aide → Rechercher les mises à jour** · **Help → Check for updates**
 
 ## Screenshot / Capture d’écran
 
@@ -109,9 +103,9 @@ de données sous Windows.
 
 ## Download / Téléchargement
 
-[Phoenix Recovery 1.8 R2 — Windows x64](https://github.com/wagnerteam7/Phoenix-Recovery/releases/tag/v1.8.2)
+[Phoenix Recovery 1.8 R3 — Windows x64](https://github.com/wagnerteam7/Phoenix-Recovery/releases/tag/v1.8.3)
 
-[Direct ZIP download / Téléchargement direct](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.2/Phoenix_Recovery_1.8.2_Windows_x64.zip) · [SHA-256](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.2/Phoenix_Recovery_1.8.2_Windows_x64.zip.sha256)
+[Direct ZIP download / Téléchargement direct](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.3/Phoenix_Recovery_1.8.3_Windows_x64.zip) · [SHA-256](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.3/Phoenix_Recovery_1.8.3_Windows_x64.zip.sha256)
 
 [Previous versions / Versions précédentes](https://github.com/wagnerteam7/Phoenix-Recovery/releases)
 
@@ -127,7 +121,7 @@ de données sous Windows.
 
 ## Installation
 
-1. Téléchargez le ZIP Windows x64 de la 1.8 R2. / Download the 1.8 R2 Windows x64 ZIP.
+1. Téléchargez le ZIP Windows x64 de la 1.8 R3. / Download the 1.8 R3 Windows x64 ZIP.
 2. Extrayez tous les fichiers sur un disque distinct de la source. / Extract all files to a different physical drive from the source.
 3. Lancez `PhoenixRecovery.exe`. / Run `PhoenixRecovery.exe`.
 
