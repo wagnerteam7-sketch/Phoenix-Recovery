@@ -34,7 +34,7 @@
 
 **English:** 1.8 R7 is now available for Windows x64. It adds experimental lost partition discovery, a partition map, overlap warnings and bounded read-only virtual volumes for Smart Recovery and session resumption.
 
-## Version précédente : 1.8 R6 / Previous release: 1.8 R6
+## Vérification et mises à jour / Verification and updates
 
 **Phoenix Verify** regroupe les résultats par état dans un bilan graphique. Sélectionnez un état pour afficher les fichiers concernés. Phoenix contrôle notamment la structure des vidéos, des JPEG et des PDF, ainsi que les CRC des archives compatibles.
 
