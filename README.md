@@ -33,9 +33,9 @@
 
 ## Screenshot / Capture d’écran
 
-*1.8 R3 — Dark mode / Mode sombre*
+*1.8 R6 — Dark mode / Mode sombre*
 
-![Phoenix Recovery 1.8 R3 — Windows interface, dark mode](phoenix-screenshot.png?v=183)
+![Phoenix Recovery 1.8 R6 — Windows interface, dark mode](phoenix-screenshot.png?v=186)
 
 ---
 
