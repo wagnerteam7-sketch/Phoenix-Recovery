@@ -7,15 +7,15 @@
 *Bring your lost files back to life.*
 
 ![Windows](windows-badge.svg)
-![Version](version-r7-badge.svg)
+![Version](version-r8-badge.svg)
 ![License](license-badge.svg)
 [![Downloads — Windows ZIP count](downloads-count.svg)](https://github.com/wagnerteam7/Phoenix-Recovery/releases)
 
-**Phoenix Recovery 1.8 R7 · Windows x64 · 19.96 MiB**
+**Phoenix Recovery 1.8 R8 · Windows x64 · 19.30 MiB**
 
-[![Download 1.8 R7 for Windows x64](download-r7-button.svg)](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.7/Phoenix_Recovery_1.8.7_Windows_x64.zip)
+[![Download 1.8 R8 for Windows x64](download-r8-button.svg)](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.8/Phoenix_Recovery_1.8.8_Windows_x64.zip)
 
-[**Télécharger la 1.8 R7 / Download 1.8 R7**](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.7/Phoenix_Recovery_1.8.7_Windows_x64.zip) · [SHA-256](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.7/Phoenix_Recovery_1.8.7_Windows_x64.zip.sha256) · [Notes de version / Release notes](https://github.com/wagnerteam7/Phoenix-Recovery/releases/tag/v1.8.7)
+[**Télécharger la 1.8 R8 / Download 1.8 R8**](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.8/Phoenix_Recovery_1.8.8_Windows_x64.zip) · [SHA-256](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.8/Phoenix_Recovery_1.8.8_Windows_x64.zip.sha256) · [Notes de version / Release notes](https://github.com/wagnerteam7/Phoenix-Recovery/releases/tag/v1.8.8)
 
 [**Site officiel / Official website**](https://wagnerteam7.github.io/Phoenix-Recovery/)
 
@@ -23,16 +23,15 @@
 
 ---
 
-## Nouveautés de la 1.8 R7 / What’s new in 1.8 R7
+## Nouveautés de la 1.8 R8 / What’s new in 1.8 R8
 
-**Phoenix Recovery 1.8.7 — Lost Partition Recovery** est disponible pour Windows x64.
+Dans **Smart Recovery → Espace libre uniquement**, analysez une copie d’image de volume ou une partition virtuelle. Ce mode prend en charge NTFS, FAT32, exFAT et, à titre expérimental, EXT2/3/4.
 
-- Recherche MBR/GPT (table secondaire incluse) et analyse approfondie des volumes candidats NTFS, FAT32, exFAT et EXT.
-- Carte des partitions, signalement des chevauchements et ouverture virtuelle en lecture seule dans Smart Recovery.
-- Prévisualisation et reprise de session limitées à la partition sélectionnée.
-- Fonction expérimentale : aucun changement de table de partition et aucune garantie de récupération.
+- Sélectionnez les fichiers sur plusieurs pages et récupérez-les sur un autre disque physique.
+- Pour reprendre une analyse, choisissez **Analyser avec sauvegarde** et conservez le dossier contenant `Phoenix-R8.session`.
+- Consultez le nouveau guide dans **Aide et soutien**. Une détection ne garantit pas la récupération.
 
-**English:** 1.8 R7 is now available for Windows x64. It adds experimental lost partition discovery, a partition map, overlap warnings and bounded read-only virtual volumes for Smart Recovery and session resumption.
+**English** — Use **Smart Recovery → Free space only** on an offline volume image or virtual partition. NTFS, FAT32 and exFAT are supported. EXT2/3/4 remains experimental. Select files across pages and recover them to another physical disk. Choose **Scan and save** to resume later with `Phoenix-R8.session`. See **Help & support** for the updated guide.
 
 ## Vérification et mises à jour / Verification and updates
 
@@ -114,11 +113,11 @@ de données sous Windows.
 
 ## Download / Téléchargement
 
-[Phoenix Recovery 1.8 R7 — Windows x64](https://github.com/wagnerteam7/Phoenix-Recovery/releases/tag/v1.8.7)
+[Phoenix Recovery 1.8 R8 — Windows x64](https://github.com/wagnerteam7/Phoenix-Recovery/releases/tag/v1.8.8)
 
-[Direct ZIP download / Téléchargement direct](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.7/Phoenix_Recovery_1.8.7_Windows_x64.zip) · [SHA-256](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.7/Phoenix_Recovery_1.8.7_Windows_x64.zip.sha256)
+[Direct ZIP download / Téléchargement direct](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.8/Phoenix_Recovery_1.8.8_Windows_x64.zip) · [SHA-256](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.8/Phoenix_Recovery_1.8.8_Windows_x64.zip.sha256)
 
-SHA-256 · `ff04b9206b1dc9d3fc2697c48977abfb61492ab468471228b86a54be6cbaa375`
+SHA-256 · `0be1b5422de26d8c9c7cf33e60b16359e55989797b59d670c52dd7dfb668d750`
 
 [Previous versions / Versions précédentes](https://github.com/wagnerteam7/Phoenix-Recovery/releases)
 
@@ -134,7 +133,7 @@ SHA-256 · `ff04b9206b1dc9d3fc2697c48977abfb61492ab468471228b86a54be6cbaa375`
 
 ## Installation
 
-1. Téléchargez le ZIP Windows x64 de la 1.8 R7. / Download the 1.8 R7 Windows x64 ZIP.
+1. Téléchargez le ZIP Windows x64 de la 1.8 R8. / Download the 1.8 R8 Windows x64 ZIP.
 2. Extrayez tous les fichiers sur un disque distinct de la source. / Extract all files to a different physical drive from the source.
 3. Lancez `PhoenixRecovery.exe`. / Run `PhoenixRecovery.exe`.
 
