@@ -29,6 +29,8 @@ jobs:
           python3 - <<'PY'
           import json, os, re, urllib.request
           from pathlib import Path
+          # Keep the last recorded ZIP count for each retired release.
+          retired = {498599232:3,498660502:3,498824460:4,498848239:2,498859413:3,499229290:1,499448153:2,499520107:3,499680006:1,499902639:2}
           total = 0
           url = f"https://api.github.com/repos/{os.environ['GITHUB_REPOSITORY']}/releases?per_page=100"
           while url:
@@ -39,12 +41,14 @@ jobs:
               if not isinstance(releases, list):
                   raise ValueError("Invalid release data")
               for release in releases:
+                  retired.pop(release["id"], None)
                   if not release.get("draft"):
                       for asset in release.get("assets", []):
                           if asset.get("name", "").endswith("_Windows_x64.zip"):
                               total += int(asset["download_count"])
               next_link = re.search(r'<(https://api\.github\.com/[^>]+)>; rel="next"', links)
               url = next_link.group(1) if next_link else None
+          total += sum(retired.values())
           right = max(32, 12 + len(str(total)) * 8)
           width = 66 + right
           svg = f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="20" role="img" aria-label="Windows ZIP downloads: {total}"><title>Windows ZIP downloads: {total}</title><clipPath id="r"><rect width="{width}" height="20" rx="3"/></clipPath><g clip-path="url(#r)"><rect width="66" height="20" fill="#555"/><rect x="66" width="{right}" height="20" fill="#007ec6"/></g><g fill="#fff" font-family="Verdana,Arial,sans-serif" font-size="11" text-anchor="middle"><text x="33" y="14">Downloads</text><text x="{66+right/2:g}" y="14">{total}</text></g></svg>\n'
