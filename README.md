@@ -37,6 +37,10 @@
 - On FAT32 and exFAT, Phoenix restores folders and handles duplicate names and long paths.
 - Free space mode now detects more ZIP, ZIP64 and PDF files ending exactly at a free-space boundary.
 
+**Validation R8/R9 :** 89 tests réussis, dont 25 nouveaux tests ciblés, sur des images simulées sous Linux. La validation sous Windows et les essais sur matériel réel restent à effectuer.
+
+**R8/R9 testing:** 89 tests passed, including 25 new targeted tests, on simulated disk images under Linux. Windows validation and testing on physical hardware are still pending.
+
 ### Espace libre / Free space
 
 Dans **Smart Recovery → Espace libre uniquement**, analysez une copie d’image de volume ou une partition virtuelle. Ce mode prend en charge NTFS, FAT32, exFAT et, à titre expérimental, EXT2/3/4.
