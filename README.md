@@ -43,9 +43,9 @@ Dans **Smart Recovery → Espace libre uniquement**, analysez une copie d’imag
 
 ## Screenshot / Capture d’écran
 
-*1.8 R6 — Dark mode / Mode sombre*
+*1.8 R8 — Dark mode / Mode sombre*
 
-![Phoenix Recovery 1.8 R6 — Windows interface, dark mode](phoenix-screenshot.png?v=186)
+![Phoenix Recovery 1.8 R8 — Windows interface, dark mode](phoenix-screenshot.png?v=188)
 
 ---
 
