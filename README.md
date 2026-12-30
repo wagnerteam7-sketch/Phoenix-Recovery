@@ -7,15 +7,15 @@
 *Bring your lost files back to life.*
 
 ![Windows](windows-badge.svg)
-![Version](version-r10-badge.svg)
+![Version](version-r11-badge.svg)
 ![License](license-badge.svg)
 [![Downloads — Windows ZIP count](downloads-count.svg)](https://github.com/wagnerteam7/Phoenix-Recovery/releases)
 
-**Phoenix Recovery 1.8 R10 · Windows x64 · 19.32 MiB**
+**Phoenix Recovery 1.8 R11 · Windows x64 · 19.34 MiB**
 
-[![Download 1.8 R10 for Windows x64](download-r10-button.svg)](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.10/Phoenix_Recovery_1.8.10_Windows_x64.zip)
+[![Download 1.8 R11 for Windows x64](download-r11-button.svg)](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.11/Phoenix_Recovery_1.8.11_Windows_x64.zip)
 
-[**Télécharger la 1.8 R10 / Download 1.8 R10**](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.10/Phoenix_Recovery_1.8.10_Windows_x64.zip) · [SHA-256](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.10/Phoenix_Recovery_1.8.10_Windows_x64.zip.sha256) · [Notes de version / Release notes](https://github.com/wagnerteam7/Phoenix-Recovery/releases/tag/v1.8.10)
+[**Télécharger la 1.8 R11 / Download 1.8 R11**](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.11/Phoenix_Recovery_1.8.11_Windows_x64.zip) · [SHA-256](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.11/Phoenix_Recovery_1.8.11_Windows_x64.zip.sha256) · [Notes de version / Release notes](https://github.com/wagnerteam7/Phoenix-Recovery/releases/tag/v1.8.11)
 
 [**Site officiel / Official website**](https://wagnerteam7.github.io/Phoenix-Recovery/)
 
@@ -23,7 +23,29 @@
 
 ---
 
-## Nouveautés de la 1.8 R10 / What’s new in 1.8 R10
+## Nouveautés de la 1.8 R11 / What's new in 1.8 R11
+
+- Interface réorganisée : menus Fichier, Outils, Résultats, Paramètres et Aide ; stratégie distincte du moteur, bouton Pause/Reprendre unique et barre de résultats simplifiée.
+- Taille par fichier réglable en octets, Ko, Mo ou Go : maximum de 1 Go par défaut (1 073 741 824 octets), minimum facultatif.
+- Smart Recovery : filtre de qualité et avertissement sur l’espace estimé nécessaire à la destination.
+- Recherche des doublons SHA-256 et export des rapports HTML/CSV désormais séparés.
+- Reconstruction expérimentale de ZIP fragmentés sur image hors ligne : deux fragments alignés, 128 Kio maximum, méthodes Store/Deflate et contrôle CRC de chaque membre. Ne couvre pas les ZIP chiffrés, ZIP64 ou la fragmentation arbitraire.
+- Création d’image brute : option de lecture en un seul passage ; un bloc illisible de 1 Mio peut être rempli de zéros. Trois passes restent le réglage par défaut.
+
+**English**
+
+- Reorganized interface: File, Tools, Results, Settings and Help menus; separate strategy and engine controls, a single Pause/Resume button and a streamlined results toolbar.
+- Per-file size settings in bytes, KB, MB or GB: default maximum of 1 GB (1,073,741,824 bytes), optional minimum.
+- Smart Recovery: quality filter and estimated destination-space warning.
+- Independent SHA-256 duplicate search and HTML/CSV report export.
+- Experimental fragmented ZIP reconstruction on offline images: two aligned fragments, up to 128 KiB, Store/Deflate methods and CRC validation for each member. Does not cover encrypted ZIP, ZIP64 or arbitrary fragmentation.
+- Raw disk imaging: optional single-pass reading; an unreadable 1 MiB block may be zero-filled. Three passes remain the default.
+
+**Validation annoncée : 276 tests réussis sous Linux, 5 tests graphiques ignorés ; validation Windows et essais sur matériel réel encore à effectuer. Exécutable Windows non signé.**
+
+**Reported validation: 276 tests passed under Linux, 5 GUI tests skipped; Windows validation and testing on physical hardware remain pending. The Windows executable is unsigned.**
+
+## Version précédente 1.8 R10 / Previous release 1.8 R10
 
 - NTFS : repli vers le secteur de démarrage de secours validé et recherche de partitions plus tolérante aux erreurs de lecture.
 - Reconstruction expérimentale de PNG fragmentés sans métadonnées : deux fragments alignés, PNG non entrelacé de 128 Kio maximum, image hors ligne et contrôles CRC/zlib.
@@ -39,7 +61,7 @@
 
 **Windows x64 :** exécutable non signé / unsigned executable.
 
-## Version précédente 1.8 R9 / Previous release 1.8 R9
+## Historique 1.8 R9 / Release history 1.8 R9
 
 - En cas d’erreur de lecture de la MFT, Phoenix réessaie chaque entrée du bloc. Il signale les entrées illisibles et s’arrête après quatre échecs consécutifs.
 - Pour les fichiers exFAT partiellement écrits, Phoenix remplace la fin non écrite par des zéros dans les aperçus et les fichiers récupérés. Phoenix Verify signale ces fichiers.
@@ -100,9 +122,9 @@ designed to recover lost or accidentally deleted files.
 - FAT32 / exFAT deleted directory entry scanning (limited to accessible directory entries)
 - Experimental EXT2 / EXT3 / EXT4 deleted inode recovery (synthetic filenames; no journal replay)
 - Live detections and access to completed files during recovery
-- Optional unified per-file size limit
+- Configurable per-file maximum (default 1 GB) and optional minimum
 - Disk health information and resumable raw disk imaging (experimental)
-- HTML / CSV result and SHA-256 duplicate group exports
+- Independent SHA-256 duplicate search and HTML / CSV result reports
 - File format filtering
 - Pause and resume recovery sessions
 - Alternative destination drive when output space runs low
@@ -130,9 +152,9 @@ de données sous Windows.
 - Recherche des entrées supprimées FAT32 / exFAT (répertoires accessibles uniquement)
 - Récupération expérimentale EXT2 / EXT3 / EXT4 (inodes supprimés, noms synthétiques, sans rejouer le journal)
 - Détections en direct et accès aux fichiers terminés pendant la récupération
-- Limite de taille unifiée par fichier, facultative
+- Taille maximale réglable par fichier (1 Go par défaut) et minimum facultatif
 - Informations sur la santé du disque et création d’image brute avec reprise (expérimental)
-- Export HTML / CSV des résultats et groupes de doublons SHA-256
+- Recherche des doublons SHA-256 et export HTML / CSV indépendants
 - Filtrage des formats de fichiers
 - Pause et reprise des sessions
 - Changement de lecteur de destination en cas de manque d’espace
@@ -147,11 +169,11 @@ de données sous Windows.
 
 ## Download / Téléchargement
 
-[Phoenix Recovery 1.8 R10 — Windows x64](https://github.com/wagnerteam7/Phoenix-Recovery/releases/tag/v1.8.10)
+[Phoenix Recovery 1.8 R11 — Windows x64](https://github.com/wagnerteam7/Phoenix-Recovery/releases/tag/v1.8.11)
 
-[Direct ZIP download / Téléchargement direct](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.10/Phoenix_Recovery_1.8.10_Windows_x64.zip) · [SHA-256](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.10/Phoenix_Recovery_1.8.10_Windows_x64.zip.sha256)
+[Direct ZIP download / Téléchargement direct](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.11/Phoenix_Recovery_1.8.11_Windows_x64.zip) · [SHA-256](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.11/Phoenix_Recovery_1.8.11_Windows_x64.zip.sha256)
 
-SHA-256 · `f3dc646fbbfbbe138cc0cc573b1073f47c4915b691ec87a14ba00f56238c3232`
+SHA-256 · `e7ddadf8539727206716040a099d82b7f7e2194b0473ef5e74d1280dab1f8506`
 
 [Previous versions / Versions précédentes](https://github.com/wagnerteam7/Phoenix-Recovery/releases)
 
@@ -167,7 +189,7 @@ SHA-256 · `f3dc646fbbfbbe138cc0cc573b1073f47c4915b691ec87a14ba00f56238c3232`
 
 ## Installation
 
-1. Téléchargez le ZIP Windows x64 de la 1.8 R10. / Download the 1.8 R10 Windows x64 ZIP.
+1. Téléchargez le ZIP Windows x64 de la 1.8 R11. / Download the 1.8 R11 Windows x64 ZIP.
 2. Extrayez tous les fichiers sur un disque distinct de la source. / Extract all files to a different physical drive from the source.
 3. Lancez `PhoenixRecovery.exe`. / Run `PhoenixRecovery.exe`.
 
