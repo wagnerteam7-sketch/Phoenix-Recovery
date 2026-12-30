@@ -7,15 +7,15 @@
 *Bring your lost files back to life.*
 
 ![Windows](windows-badge.svg)
-![Version](version-r9-badge.svg)
+![Version](version-r10-badge.svg)
 ![License](license-badge.svg)
 [![Downloads — Windows ZIP count](downloads-count.svg)](https://github.com/wagnerteam7/Phoenix-Recovery/releases)
 
-**Phoenix Recovery 1.8 R9 · Windows x64 · 19.31 MiB**
+**Phoenix Recovery 1.8 R10 · Windows x64 · 19.32 MiB**
 
-[![Download 1.8 R9 for Windows x64](download-r9-button.svg)](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.9/Phoenix_Recovery_1.8.9_Windows_x64.zip)
+[![Download 1.8 R10 for Windows x64](download-r10-button.svg)](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.10/Phoenix_Recovery_1.8.10_Windows_x64.zip)
 
-[**Télécharger la 1.8 R9 / Download 1.8 R9**](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.9/Phoenix_Recovery_1.8.9_Windows_x64.zip) · [SHA-256](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.9/Phoenix_Recovery_1.8.9_Windows_x64.zip.sha256) · [Notes de version / Release notes](https://github.com/wagnerteam7/Phoenix-Recovery/releases/tag/v1.8.9)
+[**Télécharger la 1.8 R10 / Download 1.8 R10**](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.10/Phoenix_Recovery_1.8.10_Windows_x64.zip) · [SHA-256](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.10/Phoenix_Recovery_1.8.10_Windows_x64.zip.sha256) · [Notes de version / Release notes](https://github.com/wagnerteam7/Phoenix-Recovery/releases/tag/v1.8.10)
 
 [**Site officiel / Official website**](https://wagnerteam7.github.io/Phoenix-Recovery/)
 
@@ -23,7 +23,23 @@
 
 ---
 
-## Nouveautés de la 1.8 R9 / What’s new in 1.8 R9
+## Nouveautés de la 1.8 R10 / What’s new in 1.8 R10
+
+- NTFS : repli vers le secteur de démarrage de secours validé et recherche de partitions plus tolérante aux erreurs de lecture.
+- Reconstruction expérimentale de PNG fragmentés sans métadonnées : deux fragments alignés, PNG non entrelacé de 128 Kio maximum, image hors ligne et contrôles CRC/zlib.
+- EXT4 : meilleure tolérance aux erreurs de lecture d’inodes. La prise en charge reste expérimentale.
+- Optimisation de la recherche et de la gestion des plages couvertes.
+
+**English**
+
+- NTFS: validated backup boot sector fallback and more resilient partition scanning.
+- Experimental metadata-free PNG reconstruction: two aligned fragments, non-interlaced PNG files up to 128 KiB, offline image and CRC/zlib validation.
+- EXT4: improved tolerance for inode read errors. Support remains experimental.
+- Optimized coverage range lookup and management.
+
+**Windows x64 :** exécutable non signé / unsigned executable.
+
+## Version précédente 1.8 R9 / Previous release 1.8 R9
 
 - En cas d’erreur de lecture de la MFT, Phoenix réessaie chaque entrée du bloc. Il signale les entrées illisibles et s’arrête après quatre échecs consécutifs.
 - Pour les fichiers exFAT partiellement écrits, Phoenix remplace la fin non écrite par des zéros dans les aperçus et les fichiers récupérés. Phoenix Verify signale ces fichiers.
@@ -131,11 +147,11 @@ de données sous Windows.
 
 ## Download / Téléchargement
 
-[Phoenix Recovery 1.8 R9 — Windows x64](https://github.com/wagnerteam7/Phoenix-Recovery/releases/tag/v1.8.9)
+[Phoenix Recovery 1.8 R10 — Windows x64](https://github.com/wagnerteam7/Phoenix-Recovery/releases/tag/v1.8.10)
 
-[Direct ZIP download / Téléchargement direct](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.9/Phoenix_Recovery_1.8.9_Windows_x64.zip) · [SHA-256](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.9/Phoenix_Recovery_1.8.9_Windows_x64.zip.sha256)
+[Direct ZIP download / Téléchargement direct](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.10/Phoenix_Recovery_1.8.10_Windows_x64.zip) · [SHA-256](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.10/Phoenix_Recovery_1.8.10_Windows_x64.zip.sha256)
 
-SHA-256 · `3519026200783000b117a42c5ff362733843e54bae2a231aaadf2505a0fde4f4`
+SHA-256 · `f3dc646fbbfbbe138cc0cc573b1073f47c4915b691ec87a14ba00f56238c3232`
 
 [Previous versions / Versions précédentes](https://github.com/wagnerteam7/Phoenix-Recovery/releases)
 
@@ -151,7 +167,7 @@ SHA-256 · `3519026200783000b117a42c5ff362733843e54bae2a231aaadf2505a0fde4f4`
 
 ## Installation
 
-1. Téléchargez le ZIP Windows x64 de la 1.8 R9. / Download the 1.8 R9 Windows x64 ZIP.
+1. Téléchargez le ZIP Windows x64 de la 1.8 R10. / Download the 1.8 R10 Windows x64 ZIP.
 2. Extrayez tous les fichiers sur un disque distinct de la source. / Extract all files to a different physical drive from the source.
 3. Lancez `PhoenixRecovery.exe`. / Run `PhoenixRecovery.exe`.
 
