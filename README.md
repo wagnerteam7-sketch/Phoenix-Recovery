@@ -7,15 +7,15 @@
 *Bring your lost files back to life.*
 
 ![Windows](windows-badge.svg)
-![Version](version-r11-badge.svg)
+![Version](version-r12-badge.svg)
 ![License](license-badge.svg)
 [![Downloads — Windows ZIP count](downloads-count.svg)](https://github.com/wagnerteam7/Phoenix-Recovery/releases)
 
-**Phoenix Recovery 1.8 R11 · Windows x64 · 19.34 MiB**
+**Phoenix Recovery 1.8 R12 · Windows x64 · 19.35 MiB**
 
-[![Download 1.8 R11 for Windows x64](download-r11-button.svg)](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.11/Phoenix_Recovery_1.8.11_Windows_x64.zip)
+[![Download 1.8 R12 for Windows x64](download-r12-button.svg)](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.12/Phoenix_Recovery_1.8.12_Windows_x64.zip)
 
-[**Télécharger la 1.8 R11 / Download 1.8 R11**](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.11/Phoenix_Recovery_1.8.11_Windows_x64.zip) · [SHA-256](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.11/Phoenix_Recovery_1.8.11_Windows_x64.zip.sha256) · [Notes de version / Release notes](https://github.com/wagnerteam7/Phoenix-Recovery/releases/tag/v1.8.11)
+[**Télécharger la 1.8 R12 / Download 1.8 R12**](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.12/Phoenix_Recovery_1.8.12_Windows_x64.zip) · [SHA-256](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.12/Phoenix_Recovery_1.8.12_Windows_x64.zip.sha256) · [Notes de version / Release notes](https://github.com/wagnerteam7/Phoenix-Recovery/releases/tag/v1.8.12)
 
 [**Site officiel / Official website**](https://wagnerteam7.github.io/Phoenix-Recovery/)
 
@@ -23,7 +23,21 @@
 
 ---
 
-## Nouveautés de la 1.8 R11 / What's new in 1.8 R11
+## Nouveautés de la 1.8 R12 / What's new in 1.8 R12
+
+### Français
+- Smart Recovery explique l’indice de récupérabilité du fichier sélectionné. Le filtrage du catalogue utilise moins de mémoire temporaire.
+- Contrôles renforcés sur les dossiers de destination et les sauvegardes de session. Pour une source brute, choisissez un autre disque physique local identifiable.
+- L’imagerie affiche les zones et secteurs logiques touchés par les erreurs de lecture.
+- Reconstruction JPEG expérimentale sur image hors ligne, limitée aux JPEG baseline avec marqueurs de redémarrage, deux fragments alignés et 128 Kio maximum. Le décodage ne garantit pas l’intégrité.
+
+### English
+- Smart Recovery explains the recovery estimate for the selected file. Catalogue filtering uses less temporary memory.
+- Stronger checks for output folders and saved sessions. For raw sources, choose a separate identifiable local physical drive.
+- Imaging shows affected ranges and logical sectors.
+- Experimental JPEG reconstruction on offline images supports baseline JPEGs with restart markers, two aligned fragments and a 128 KiB limit. Decoding cannot guarantee integrity.
+
+## Version précédente 1.8 R11 / Previous release 1.8 R11
 
 - Interface réorganisée : menus Fichier, Outils, Résultats, Paramètres et Aide ; stratégie distincte du moteur, bouton Pause/Reprendre unique et barre de résultats simplifiée.
 - Taille par fichier réglable en octets, Ko, Mo ou Go : maximum de 1 Go par défaut (1 073 741 824 octets), minimum facultatif.
@@ -45,7 +59,7 @@
 
 **Reported validation: 276 tests passed under Linux, 5 GUI tests skipped; Windows validation and testing on physical hardware remain pending. The Windows executable is unsigned.**
 
-## Version précédente 1.8 R10 / Previous release 1.8 R10
+## Historique / Release history · 1.8 R10
 
 - NTFS : repli vers le secteur de démarrage de secours validé et recherche de partitions plus tolérante aux erreurs de lecture.
 - Reconstruction expérimentale de PNG fragmentés sans métadonnées : deux fragments alignés, PNG non entrelacé de 128 Kio maximum, image hors ligne et contrôles CRC/zlib.
@@ -99,9 +113,9 @@ Dans **Smart Recovery → Espace libre uniquement**, analysez une copie d’imag
 
 ## Screenshot / Capture d’écran
 
-*1.8 R11 — Dark mode / Mode sombre*
+*1.8 R12 — Dark mode / Mode sombre*
 
-![Phoenix Recovery 1.8 R11 — Windows interface, dark mode](phoenix-screenshot.png?v=1811)
+![Phoenix Recovery 1.8 R12 — Windows interface, dark mode](phoenix-screenshot.png?v=1812)
 
 ---
 
@@ -169,11 +183,11 @@ de données sous Windows.
 
 ## Download / Téléchargement
 
-[Phoenix Recovery 1.8 R11 — Windows x64](https://github.com/wagnerteam7/Phoenix-Recovery/releases/tag/v1.8.11)
+[Phoenix Recovery 1.8 R12 — Windows x64](https://github.com/wagnerteam7/Phoenix-Recovery/releases/tag/v1.8.12)
 
-[Direct ZIP download / Téléchargement direct](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.11/Phoenix_Recovery_1.8.11_Windows_x64.zip) · [SHA-256](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.11/Phoenix_Recovery_1.8.11_Windows_x64.zip.sha256)
+[Direct ZIP download / Téléchargement direct](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.12/Phoenix_Recovery_1.8.12_Windows_x64.zip) · [SHA-256](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.12/Phoenix_Recovery_1.8.12_Windows_x64.zip.sha256)
 
-SHA-256 · `e7ddadf8539727206716040a099d82b7f7e2194b0473ef5e74d1280dab1f8506`
+SHA-256 · `8ee2639140a9d8f02b9af88a3c455569189e36353ccb915d71d66defc2698e1a`
 
 [Previous versions / Versions précédentes](https://github.com/wagnerteam7/Phoenix-Recovery/releases)
 
@@ -189,7 +203,7 @@ SHA-256 · `e7ddadf8539727206716040a099d82b7f7e2194b0473ef5e74d1280dab1f8506`
 
 ## Installation
 
-1. Téléchargez le ZIP Windows x64 de la 1.8 R11. / Download the 1.8 R11 Windows x64 ZIP.
+1. Téléchargez le ZIP Windows x64 de la 1.8 R12. / Download the 1.8 R12 Windows x64 ZIP.
 2. Extrayez tous les fichiers sur un disque distinct de la source. / Extract all files to a different physical drive from the source.
 3. Lancez `PhoenixRecovery.exe`. / Run `PhoenixRecovery.exe`.
 
