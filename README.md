@@ -7,15 +7,15 @@
 *Bring your lost files back to life.*
 
 ![Windows](windows-badge.svg)
-![Version](version-r13-badge.svg)
+![Version](version-r15-badge.svg)
 ![License](license-badge.svg)
 [![Downloads — Windows ZIP count](downloads-count.svg)](https://github.com/wagnerteam7/Phoenix-Recovery/releases)
 
-**Phoenix Recovery 1.8 R13 · Windows x64 · 19.38 MiB**
+**Phoenix Recovery 1.8 R15 · Windows x64 · 20.12 MiB**
 
-[![Download 1.8 R13 for Windows x64](download-r13-button.svg)](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.13/Phoenix_Recovery_1.8.13_Windows_x64.zip)
+[![Download 1.8 R15 for Windows x64](download-r15-button.svg)](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.15/Phoenix_Recovery_1.8.15_Windows_x64.zip)
 
-[**Télécharger la 1.8 R13 / Download 1.8 R13**](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.13/Phoenix_Recovery_1.8.13_Windows_x64.zip) · [SHA-256](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.13/Phoenix_Recovery_1.8.13_Windows_x64.zip.sha256) · [Notes de version / Release notes](https://github.com/wagnerteam7/Phoenix-Recovery/releases/tag/v1.8.13)
+[**Télécharger la 1.8 R15 / Download 1.8 R15**](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.15/Phoenix_Recovery_1.8.15_Windows_x64.zip) · [SHA-256](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.15/Phoenix_Recovery_1.8.15_Windows_x64.zip.sha256) · [Notes de version / Release notes](https://github.com/wagnerteam7/Phoenix-Recovery/releases/tag/v1.8.15)
 
 [**Site officiel / Official website**](https://wagnerteam7.github.io/Phoenix-Recovery/)
 
@@ -23,7 +23,25 @@
 
 ---
 
-## Nouveautés de la 1.8 R13 / What's new in 1.8 R13
+## Nouveautés de la 1.8 R15 / What's new in 1.8 R15
+
+### Français
+
+- Sur une image NTFS, Doctor compare la MFT et son miroir. Vous pouvez appliquer la stratégie recommandée sans démarrer l’analyse.
+- Dans Outils → Partitions perdues, Phoenix peut combiner un en-tête GPT valide avec la table de secours ou reconnaître une entrée MBR sans signature après vérification des métadonnées NTFS. Les partitions proposées sont virtuelles.
+- Sur image, Phoenix peut exploiter certains secteurs de secours FAT32 et exFAT, conserver des chemins NTFS partiels et contrôler les sommes CRC32C des superblocs EXT compatibles. EXT reste expérimental.
+- Le plafond par fichier passe à 20 Go par défaut. Vous pouvez le modifier ou le désactiver. Les sessions conservent leur réglage.
+- Exécutable Windows non signé. Les essais sur matériel réel restent nécessaires. Récupérez vos fichiers sur un autre disque physique.
+
+### English
+
+- On NTFS images, Doctor compares the MFT with its mirror. You can apply the recommended settings without starting a scan.
+- Under Tools → Lost partitions, Phoenix can combine a valid GPT header with the opposite partition array or verify an entry from an unsigned MBR against NTFS metadata. The proposed partitions are virtual.
+- On images, Phoenix can use selected FAT32 and exFAT backup boot sectors, retain partial NTFS paths and check CRC32C on compatible EXT superblocks. EXT remains experimental.
+- The default per-file limit is now 20 GB. You can change or disable it. Saved sessions keep their own settings.
+- Unsigned Windows executable. Hardware testing is still needed. Recover files to a separate physical drive.
+
+## Version précédente 1.8 R13 / Previous release 1.8 R13
 
 ### Français
 - Phoenix Disk Doctor : diagnostic rapide dans Outils, relevé S.M.A.R.T., rapport HTML/TXT et recommandations adaptées aux informations disponibles.
@@ -41,7 +59,7 @@
 
 **Reported validation: 320 tests passed under Linux (27 targeted Disk Doctor tests), 5 GUI tests skipped. Windows hardware testing remains necessary. The Windows executable is unsigned.**
 
-## Version précédente 1.8 R12 / Previous release 1.8 R12
+## Historique 1.8 R12 / Release history 1.8 R12
 
 ### Français
 - Smart Recovery explique l’indice de récupérabilité du fichier sélectionné. Le filtrage du catalogue utilise moins de mémoire temporaire.
@@ -154,7 +172,7 @@ designed to recover lost or accidentally deleted files.
 - FAT32 / exFAT deleted directory entry scanning (limited to accessible directory entries)
 - Experimental EXT2 / EXT3 / EXT4 deleted inode recovery (synthetic filenames; no journal replay)
 - Live detections and access to completed files during recovery
-- Configurable per-file maximum (default 1 GB) and optional minimum
+- Configurable per-file maximum (default 20 GB) and optional minimum
 - Phoenix Disk Doctor: quick disk diagnostic, S.M.A.R.T. telemetry and HTML / TXT recommendations report
 - Disk health information and resumable raw disk imaging (experimental)
 - Independent SHA-256 duplicate search and HTML / CSV result reports
@@ -185,7 +203,7 @@ de données sous Windows.
 - Recherche des entrées supprimées FAT32 / exFAT (répertoires accessibles uniquement)
 - Récupération expérimentale EXT2 / EXT3 / EXT4 (inodes supprimés, noms synthétiques, sans rejouer le journal)
 - Détections en direct et accès aux fichiers terminés pendant la récupération
-- Taille maximale réglable par fichier (1 Go par défaut) et minimum facultatif
+- Taille maximale réglable par fichier (20 Go par défaut) et minimum facultatif
 - Phoenix Disk Doctor : diagnostic rapide, télémétrie S.M.A.R.T. et rapport de recommandations HTML / TXT
 - Informations sur la santé du disque et création d’image brute avec reprise (expérimental)
 - Recherche des doublons SHA-256 et export HTML / CSV indépendants
@@ -203,11 +221,11 @@ de données sous Windows.
 
 ## Download / Téléchargement
 
-[Phoenix Recovery 1.8 R13 — Windows x64](https://github.com/wagnerteam7/Phoenix-Recovery/releases/tag/v1.8.13)
+[Phoenix Recovery 1.8 R15 — Windows x64](https://github.com/wagnerteam7/Phoenix-Recovery/releases/tag/v1.8.15)
 
-[Direct ZIP download / Téléchargement direct](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.13/Phoenix_Recovery_1.8.13_Windows_x64.zip) · [SHA-256](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.13/Phoenix_Recovery_1.8.13_Windows_x64.zip.sha256)
+[Direct ZIP download / Téléchargement direct](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.15/Phoenix_Recovery_1.8.15_Windows_x64.zip) · [SHA-256](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.15/Phoenix_Recovery_1.8.15_Windows_x64.zip.sha256)
 
-SHA-256 · `f3a5423d6e92dafc5c1ed6f40e7b21fa6ad22b30661830261d4b6106c43e2502`
+SHA-256 · `d2c2c824b0445fbce397528d3372f140457515126cb43e5e697a7139dae67d29`
 
 [Previous versions / Versions précédentes](https://github.com/wagnerteam7/Phoenix-Recovery/releases)
 
@@ -223,7 +241,7 @@ SHA-256 · `f3a5423d6e92dafc5c1ed6f40e7b21fa6ad22b30661830261d4b6106c43e2502`
 
 ## Installation
 
-1. Téléchargez le ZIP Windows x64 de la 1.8 R13. / Download the 1.8 R13 Windows x64 ZIP.
+1. Téléchargez le ZIP Windows x64 de la 1.8 R15. / Download the 1.8 R15 Windows x64 ZIP.
 2. Extrayez tous les fichiers sur un disque distinct de la source. / Extract all files to a different physical drive from the source.
 3. Lancez `PhoenixRecovery.exe`. / Run `PhoenixRecovery.exe`.
 
