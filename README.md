@@ -7,15 +7,15 @@
 *Bring your lost files back to life.*
 
 ![Windows](windows-badge.svg)
-![Version](version-r15-badge.svg)
+![Version](version-r17-badge.svg)
 ![License](license-badge.svg)
 [![Downloads — Windows ZIP count](downloads-count.svg)](https://github.com/wagnerteam7/Phoenix-Recovery/releases)
 
-**Phoenix Recovery 1.8 R15 · Windows x64 · 20.12 MiB**
+**Phoenix Recovery 1.8 R17 · Windows x64 · 20.27 MiB**
 
-[![Download 1.8 R15 for Windows x64](download-r15-button.svg)](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.15/Phoenix_Recovery_1.8.15_Windows_x64.zip)
+[![Download 1.8 R17 for Windows x64](download-r17-button.svg)](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.17/Phoenix_Recovery_1.8.17_Windows_x64.zip)
 
-[**Télécharger la 1.8 R15 / Download 1.8 R15**](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.15/Phoenix_Recovery_1.8.15_Windows_x64.zip) · [SHA-256](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.15/Phoenix_Recovery_1.8.15_Windows_x64.zip.sha256) · [Notes de version / Release notes](https://github.com/wagnerteam7/Phoenix-Recovery/releases/tag/v1.8.15)
+[**Télécharger la 1.8 R17 / Download 1.8 R17**](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.17/Phoenix_Recovery_1.8.17_Windows_x64.zip) · [SHA-256](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.17/Phoenix_Recovery_1.8.17_Windows_x64.zip.sha256) · [Notes de version / Release notes](https://github.com/wagnerteam7/Phoenix-Recovery/releases/tag/v1.8.17)
 
 [**Site officiel / Official website**](https://wagnerteam7.github.io/Phoenix-Recovery/)
 
@@ -23,7 +23,29 @@
 
 ---
 
-## Nouveautés de la 1.8 R15 / What's new in 1.8 R15
+## Nouveautés de la 1.8 R17 / What's new in 1.8 R17
+
+### Français
+
+- Trois profils de reconstruction expérimentale sur image hors ligne : Rapide, Approfondi (4 fragments) et Expert (8 fragments).
+- Sans métadonnées, le mode Expert peut reconstruire des PNG non entrelacés jusqu’à 100 Mio sous conditions, avec un écart maximal de 64 secteurs par raccord et certains écarts non alignés entre blocs IDAT. Vérification CRC et zlib.
+- Si la MFT NTFS est exploitable et les clusters libres, reconstruction assistée de JPEG, PNG, ZIP, PDF et MP4. Sans MFT, les formats autres que PNG restent limités à deux fragments alignés et 128 Kio.
+- Guide des commandes intégré, menu Analyse et crédit Benjamin B. dans À propos. Taille maximale de fichier réglable, 20 Go par défaut.
+- Exécutable Windows x64 non signé. Les essais matériels restent nécessaires. Travaillez sur une copie de l’image, vers un autre disque.
+
+### English
+
+- Three experimental offline-image reconstruction profiles: Quick, Deep (4 fragments) and Expert (8 fragments).
+- Without metadata, Expert mode supports selected non-interlaced PNG files up to 100 MiB, gaps of up to 64 sectors per join and selected unaligned gaps between IDAT chunks. CRC and zlib validation.
+- NTFS MFT-assisted recovery of JPEG, PNG, ZIP, PDF and MP4 when usable metadata survives and clusters are free. Without MFT, other formats remain limited to two aligned fragments and 128 KiB.
+- Command guide, Scan menu and Benjamin B. credit in About. Adjustable per-file limit, 20 GB by default.
+- Unsigned Windows x64 executable. Hardware testing is still needed. Work from a copy of the image and recover to a separate drive.
+
+La base de développement R17 a passé 396 tests Linux sur des images simulées, dont 24 nouveaux (5 tests graphiques ignorés). ZIP Windows corrigé fourni par l’auteur : intégrité ZIP et SHA-256 vérifiées. Les modifications locales et les essais matériels Windows ne sont pas couverts par ces résultats.
+
+The R17 development base passed 396 Linux tests on simulated images, including 24 new tests (5 GUI tests skipped). The author's corrected Windows ZIP passed archive and SHA-256 checks. Local corrections and Windows hardware testing are not covered by those test results.
+
+## Historique 1.8 R15 / Release history 1.8 R15
 
 ### Français
 
@@ -41,7 +63,7 @@
 - The default per-file limit is now 20 GB. You can change or disable it. Saved sessions keep their own settings.
 - Unsigned Windows executable. Hardware testing is still needed. Recover files to a separate physical drive.
 
-## Version précédente 1.8 R13 / Previous release 1.8 R13
+## Historique 1.8 R13 / Release history 1.8 R13
 
 ### Français
 - Phoenix Disk Doctor : diagnostic rapide dans Outils, relevé S.M.A.R.T., rapport HTML/TXT et recommandations adaptées aux informations disponibles.
@@ -149,9 +171,9 @@ Dans **Smart Recovery → Espace libre uniquement**, analysez une copie d’imag
 
 ## Screenshot / Capture d’écran
 
-*1.8 R15 — Dark mode / Mode sombre*
+*1.8 R17 — Dark mode / Mode sombre*
 
-![Phoenix Recovery 1.8 R15 — Windows interface, dark mode](phoenix-screenshot.png?v=1815)
+![Phoenix Recovery 1.8 R17 — Windows interface, dark mode](phoenix-screenshot.png?v=1817)
 
 ---
 
@@ -221,11 +243,11 @@ de données sous Windows.
 
 ## Download / Téléchargement
 
-[Phoenix Recovery 1.8 R15 — Windows x64](https://github.com/wagnerteam7/Phoenix-Recovery/releases/tag/v1.8.15)
+[Phoenix Recovery 1.8 R17 — Windows x64](https://github.com/wagnerteam7/Phoenix-Recovery/releases/tag/v1.8.17)
 
-[Direct ZIP download / Téléchargement direct](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.15/Phoenix_Recovery_1.8.15_Windows_x64.zip) · [SHA-256](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.15/Phoenix_Recovery_1.8.15_Windows_x64.zip.sha256)
+[Direct ZIP download / Téléchargement direct](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.17/Phoenix_Recovery_1.8.17_Windows_x64.zip) · [SHA-256](https://github.com/wagnerteam7/Phoenix-Recovery/releases/download/v1.8.17/Phoenix_Recovery_1.8.17_Windows_x64.zip.sha256)
 
-SHA-256 · `d2c2c824b0445fbce397528d3372f140457515126cb43e5e697a7139dae67d29`
+SHA-256 · `c6744bc90545cb8ea1df2ce16f403548d0f4a196c2da1f2325877ba182c86ccb`
 
 [Previous versions / Versions précédentes](https://github.com/wagnerteam7/Phoenix-Recovery/releases)
 
@@ -241,7 +263,7 @@ SHA-256 · `d2c2c824b0445fbce397528d3372f140457515126cb43e5e697a7139dae67d29`
 
 ## Installation
 
-1. Téléchargez le ZIP Windows x64 de la 1.8 R15. / Download the 1.8 R15 Windows x64 ZIP.
+1. Téléchargez le ZIP Windows x64 de la 1.8 R17. / Download the 1.8 R17 Windows x64 ZIP.
 2. Extrayez tous les fichiers sur un disque distinct de la source. / Extract all files to a different physical drive from the source.
 3. Lancez `PhoenixRecovery.exe`. / Run `PhoenixRecovery.exe`.
 
@@ -272,7 +294,7 @@ Always recover files to another physical drive. A playable preview or a successf
 
 **Developed by Yeti**
 
-Proprietary Freeware — Not Open Source
+Proprietary Freeware — Benjamin B.
 
 © 2026 Yeti. All rights reserved.
 
